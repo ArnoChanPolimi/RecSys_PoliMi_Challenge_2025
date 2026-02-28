@@ -1,0 +1,57 @@
+2026-01-01 21:23:52,628 - INFO - All recommenders imported successfully
+2026-01-01 21:23:52,629 - INFO - 
+============================ Start FIXED VERSION ===========================
+
+2026-01-01 21:23:52,629 - INFO - ===== 1. Loading data =====
+2026-01-01 21:23:52,894 - INFO - Training data loaded, shape=(3043058, 2)
+2026-01-01 21:23:52,897 - INFO - Target users loaded, shape=(27095, 1)
+2026-01-01 21:23:52,899 - INFO - ===== 2. Building URM =====
+2026-01-01 21:23:52,902 - INFO - Number of users: 27095, Number of items: 6969
+2026-01-01 21:23:52,941 - INFO - URM_all built, shape=(27095, 6969), nnz=3043058
+2026-01-01 21:23:52,941 - INFO - ===== 3. Splitting train/validation sets =====
+2026-01-01 21:23:59,895 - INFO - Train shape: (27095, 6969), nnz=2423635
+2026-01-01 21:23:59,896 - INFO - Val shape: (27095, 6969), nnz=619423
+2026-01-01 21:23:59,896 - INFO - ===== 4. User grouping (fixed 3 groups) =====
+2026-01-01 21:23:59,907 - INFO - Group distribution: {'low': 9202, 'mid': 8920, 'high': 8973}
+2026-01-01 21:23:59,908 - INFO -   low: 9202 users (34.0%)
+2026-01-01 21:23:59,908 - INFO -   mid: 8920 users (32.9%)
+2026-01-01 21:23:59,908 - INFO -   high: 8973 users (33.1%)
+2026-01-01 21:23:59,909 - INFO - ===== 5. Setting fixed parameters and weights =====
+2026-01-01 21:23:59,909 - INFO - Fixed weights:
+2026-01-01 21:23:59,909 - INFO -   low: {'EASE': 0.3333333333333333, 'ItemKNN': 0.3333333333333333, 'Graph': 0.3333333333333333}
+2026-01-01 21:23:59,909 - INFO -   mid: {'EASE': 0.25, 'SLIM': 0.25, 'ItemKNN': 0.25, 'Graph': 0.25}
+2026-01-01 21:23:59,909 - INFO -   high: {'EASE': 0.25, 'SLIM': 0.25, 'ItemKNN': 0.25, 'Graph': 0.25}
+2026-01-01 21:23:59,909 - INFO - ===== 6. Training models for each group =====
+2026-01-01 21:23:59,911 - INFO - --- Processing group: low ---
+2026-01-01 21:23:59,913 - INFO -   Group low: 9202 users, URM shape: (9202, 6969)
+2026-01-01 21:23:59,917 - INFO -     Fitting EASE with params: {'l2_norm': 100}
+2026-01-01 21:24:10,240 - INFO -     Fitting ItemKNN with params: {'topK': 50, 'shrink': 20}
+2026-01-01 21:24:11,371 - INFO -     Fitting P3alpha with params: {'alpha': 0.5, 'topK': 100}
+2026-01-01 21:24:12,307 - INFO - --- Processing group: mid ---
+2026-01-01 21:24:12,311 - INFO -   Group mid: 8920 users, URM shape: (8920, 6969)
+2026-01-01 21:24:12,320 - INFO -     Fitting EASE with params: {'l2_norm': 100}
+2026-01-01 21:24:28,289 - INFO -     Fitting SLIM with params: {'topK': 200, 'l1_ratio': 0.01}
+2026-01-01 21:26:43,655 - INFO -     Fitting ItemKNN with params: {'topK': 100, 'shrink': 10}
+2026-01-01 21:26:45,506 - INFO -     Fitting P3alpha with params: {'alpha': 0.6, 'topK': 200}
+2026-01-01 21:26:47,414 - INFO - --- Processing group: high ---
+2026-01-01 21:26:47,422 - INFO -   Group high: 8973 users, URM shape: (8973, 6969)
+2026-01-01 21:26:47,450 - INFO -     Fitting EASE with params: {'l2_norm': 100}
+2026-01-01 21:27:01,989 - INFO -     Fitting SLIM with params: {'topK': 300, 'l1_ratio': 0.001}
+2026-01-01 21:39:32,026 - INFO -     Fitting ItemKNN with params: {'topK': 150, 'shrink': 5}
+2026-01-01 21:39:36,058 - INFO -     Fitting P3alpha with params: {'alpha': 0.7, 'topK': 300}
+2026-01-01 21:39:40,534 - INFO - ===== 8. Testing on validation set (optional) =====
+2026-01-01 21:39:40,544 - INFO - Testing on 15 sample users
+2026-01-01 21:39:40,570 - INFO -   User 19443 (group=low): Recall@20 = 0.0000
+2026-01-01 21:39:40,595 - INFO -   User 12657 (group=low): Recall@20 = 0.3333
+2026-01-01 21:39:40,620 - INFO -   User 7062 (group=low): Recall@20 = 0.0000
+2026-01-01 21:39:40,644 - INFO -   User 13942 (group=low): Recall@20 = 0.3750
+2026-01-01 21:39:40,678 - INFO -   User 13999 (group=low): Recall@20 = 0.0000
+2026-01-01 21:39:40,719 - INFO -   User 17773 (group=mid): Recall@20 = 0.3333
+2026-01-01 21:39:40,760 - INFO -   User 24696 (group=mid): Recall@20 = 0.0000
+2026-01-01 21:39:40,814 - INFO -   User 9583 (group=mid): Recall@20 = 0.2000
+2026-01-01 21:39:40,855 - INFO -   User 6155 (group=mid): Recall@20 = 0.0714
+2026-01-01 21:39:40,896 - INFO -   User 7570 (group=mid): Recall@20 = 0.0500
+2026-01-01 21:39:41,091 - INFO - Average Recall@20 on 15 test users: 0.1256
+2026-01-01 21:39:41,092 - INFO - ===== 9. Generating submission for target users =====
+2026-01-01 21:39:41,093 - INFO - Generating recommendations for 27095 target users
+2026-01-01 22:24:54,077 - INFO - Submission saved to: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\data\output_data\submission_fixed_20260101_222454.csv

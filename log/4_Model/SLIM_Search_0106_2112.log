@@ -1,0 +1,7 @@
+2026-01-06 21:12:04,948 [INFO] 使用抽样验证: 5000 用户 (总有效验证用户: 27095)
+2026-01-06 21:12:05,457 [INFO] 开始贝叶斯搜索...
+2026-01-07 16:17:34,160 [ERROR] 程序运行出错
+Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\run_SLIMElasticNet.py", line 331, in main
+    best_params = search.get_best_parameters()
+AttributeError: 'SearchBayesianSkopt' object has no attribute 'get_best_parameters'

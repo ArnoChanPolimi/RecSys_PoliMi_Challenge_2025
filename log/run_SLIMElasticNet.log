@@ -1,0 +1,14 @@
+2026-01-05 20:30:15,479 [INFO] ======================================================================
+2026-01-05 20:30:15,481 [INFO] SLIM ElasticNet pipeline started (Optimized with Sampling)
+2026-01-05 20:30:15,482 [INFO] Project root: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi
+2026-01-05 20:30:15,483 [INFO] ======================================================================
+2026-01-05 20:30:15,524 [INFO] Loading data
+2026-01-05 20:30:16,719 [INFO] Train interactions: 3043058
+2026-01-05 20:30:16,751 [INFO] Target users: 27095
+2026-01-05 20:30:16,985 [INFO] URM shape: 27095 users x 6969 items
+2026-01-05 20:30:16,986 [INFO] URM nnz: 3043058
+2026-01-05 20:30:16,997 [INFO] Splitting train/validation
+2026-01-05 20:30:27,460 [INFO] Train nnz: 2434424
+2026-01-05 20:30:27,461 [INFO] Validation nnz: 608634
+2026-01-05 20:30:27,461 [INFO] Starting Bayesian hyperparameter search...
+2026-01-05 20:30:29,707 [INFO] Sampling 5000 users for faster evaluation

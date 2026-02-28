@@ -1,0 +1,279 @@
+2025-12-29 18:12:39,928 - INFO - ===== 1. Loading data =====
+2025-12-29 18:12:40,196 - INFO - Training data loaded, shape=(3043058, 2)
+2025-12-29 18:12:40,200 - INFO - Target users loaded, shape=(27095, 1)
+2025-12-29 18:12:40,206 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-29 18:12:40,206 - INFO - ===== 2. Building URM =====
+2025-12-29 18:12:40,251 - INFO - URM_all built, non-zero elements=3043058
+2025-12-29 18:12:40,251 - INFO - ===== 3. Splitting train/validation sets =====
+2025-12-29 18:12:47,253 - INFO - Train/validation split done, train nnz=2423635, val nnz=619423
+2025-12-29 18:12:47,253 - INFO - ===== 3b. User grouping by number of interactions =====
+2025-12-29 18:12:47,265 - INFO - User groups: low=19458, mid=7389, high=248
+2025-12-29 18:12:47,265 - INFO - ===== 4. Algorithm placeholder =====
+2025-12-29 18:12:47,265 - INFO - ===== Fitting all models =====
+2025-12-29 18:12:47,434 - INFO - ===== Optimizing group 'high' =====
+2025-12-29 18:12:47,434 - INFO - --- Optimizing model 'EASE' ---
+2025-12-29 18:12:47,551 - INFO - Note: NumExpr detected 16 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2025-12-29 18:12:47,551 - INFO - NumExpr defaulting to 8 threads.
+2025-12-29 19:32:14,585 - INFO - ===== 1. Loading data =====
+2025-12-29 19:32:14,884 - INFO - Training data loaded, shape=(3043058, 2)
+2025-12-29 19:32:14,889 - INFO - Target users loaded, shape=(27095, 1)
+2025-12-29 19:32:14,894 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-29 19:32:14,895 - INFO - ===== 2. Building URM =====
+2025-12-29 19:32:14,946 - INFO - URM_all built, non-zero elements=3043058
+2025-12-29 19:32:14,946 - INFO - ===== 3. Splitting train/validation sets =====
+2025-12-29 19:32:21,423 - INFO - Train/validation split done, train nnz=2423635, val nnz=619423
+2025-12-29 19:32:21,423 - INFO - ===== 3b. User grouping based on actual data distribution =====
+2025-12-29 19:32:21,446 - INFO - 重新分组结果:
+2025-12-29 19:32:21,448 - INFO -   阈值: low≤47, mid≤108, high>108
+2025-12-29 19:32:21,448 - INFO -   用户分布: low=8979(33.1%), mid=8922(32.9%), high=9194(33.9%)
+2025-12-29 19:32:21,448 - INFO - ===== 4. Algorithm placeholder =====
+2025-12-29 19:32:21,448 - INFO - ===== Fitting all models =====
+2025-12-29 19:32:21,647 - INFO - 用户组模型分配:
+2025-12-29 19:32:21,653 - INFO -   high: ['EASE', 'SLIM', 'ItemKNN', 'Graph']
+2025-12-29 19:32:21,653 - INFO -   mid: ['EASE', 'SLIM', 'ItemKNN', 'Graph']
+2025-12-29 19:32:21,653 - INFO -   low: ['EASE', 'ItemKNN', 'Graph']
+2025-12-29 19:32:21,655 - INFO - ===== Optimizing group 'high' =====
+2025-12-29 19:32:21,664 - INFO - --- Optimizing model 'EASE' ---
+2025-12-29 19:32:21,724 - INFO - Note: NumExpr detected 16 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2025-12-29 19:32:21,725 - INFO - NumExpr defaulting to 8 threads.
+2025-12-29 19:33:47,776 - INFO - ===== 1. Loading data =====
+2025-12-29 19:33:48,017 - INFO - Training data loaded, shape=(3043058, 2)
+2025-12-29 19:33:48,020 - INFO - Target users loaded, shape=(27095, 1)
+2025-12-29 19:33:48,025 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-29 19:33:48,025 - INFO - ===== 2. Building URM =====
+2025-12-29 19:33:48,063 - INFO - URM_all built, non-zero elements=3043058
+2025-12-29 19:33:48,063 - INFO - ===== 3. Splitting train/validation sets =====
+2025-12-29 19:33:54,437 - INFO - Train/validation split done, train nnz=2423635, val nnz=619423
+2025-12-29 19:33:54,437 - INFO - ===== 3b. User grouping based on actual data distribution =====
+2025-12-29 19:33:54,457 - INFO - 重新分组结果:
+2025-12-29 19:33:54,457 - INFO -   阈值: low≤47, mid≤108, high>108
+2025-12-29 19:33:54,457 - INFO -   用户分布: low=8979(33.1%), mid=8922(32.9%), high=9194(33.9%)
+2025-12-29 19:33:54,457 - INFO - ===== 4. Algorithm placeholder =====
+2025-12-29 19:33:54,457 - INFO - ===== Fitting all models =====
+2025-12-29 19:33:54,602 - INFO - 用户组模型分配:
+2025-12-29 19:33:54,607 - INFO -   high: ['EASE', 'SLIM', 'ItemKNN', 'Graph']
+2025-12-29 19:33:54,607 - INFO -   mid: ['EASE', 'SLIM', 'ItemKNN', 'Graph']
+2025-12-29 19:33:54,607 - INFO -   low: ['EASE', 'ItemKNN', 'Graph']
+2025-12-29 19:33:54,610 - INFO - ===== Optimizing group 'high' =====
+2025-12-29 19:33:54,616 - INFO - --- Optimizing model 'EASE' ---
+2025-12-29 19:33:54,669 - INFO - Note: NumExpr detected 16 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2025-12-29 19:33:54,670 - INFO - NumExpr defaulting to 8 threads.
+2025-12-29 20:14:56,623 - INFO - ===== 1. Loading data =====
+2025-12-29 20:14:56,891 - INFO - Training data loaded, shape=(3043058, 2)
+2025-12-29 20:14:56,895 - INFO - Target users loaded, shape=(27095, 1)
+2025-12-29 20:14:56,900 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-29 20:14:56,900 - INFO - ===== 2. Building URM =====
+2025-12-29 20:14:56,947 - INFO - URM_all built, non-zero elements=3043058
+2025-12-29 20:14:56,947 - INFO - ===== 3. Splitting train/validation sets =====
+2025-12-29 20:15:03,688 - INFO - Train/validation split done, train nnz=2423635, val nnz=619423
+2025-12-29 20:15:03,688 - INFO - ===== 3b. User grouping based on actual data distribution =====
+2025-12-29 20:15:03,703 - INFO - 重新分组结果:
+2025-12-29 20:15:03,703 - INFO -   阈值: low≤47, mid≤108, high>108
+2025-12-29 20:15:03,703 - INFO -   用户分布: low=8979(33.1%), mid=8922(32.9%), high=9194(33.9%)
+2025-12-29 20:15:03,703 - INFO - ===== 4. Algorithm placeholder =====
+2025-12-29 20:15:03,703 - INFO - ===== Fitting all models =====
+2025-12-29 20:15:03,871 - INFO - 用户组模型分配:
+2025-12-29 20:15:03,876 - INFO -   high: ['EASE', 'SLIM', 'ItemKNN', 'Graph']
+2025-12-29 20:15:03,876 - INFO -   mid: ['EASE', 'SLIM', 'ItemKNN', 'Graph']
+2025-12-29 20:15:03,877 - INFO -   low: ['EASE', 'ItemKNN', 'Graph']
+2025-12-29 20:15:03,878 - INFO - ===== Optimizing group 'high' =====
+2025-12-29 20:15:03,887 - INFO - --- Optimizing model 'EASE' ---
+2025-12-29 20:15:17,079 - INFO - Note: NumExpr detected 16 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2025-12-29 20:15:17,079 - INFO - NumExpr defaulting to 8 threads.
+2025-12-29 20:36:36,453 - INFO - ===== 1. Loading data =====
+2025-12-29 20:36:36,707 - INFO - Training data loaded, shape=(3043058, 2)
+2025-12-29 20:36:36,710 - INFO - Target users loaded, shape=(27095, 1)
+2025-12-29 20:36:36,716 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-29 20:36:36,716 - INFO - ===== 2. Building URM =====
+2025-12-29 20:36:36,752 - INFO - URM_all built, non-zero elements=3043058
+2025-12-29 20:36:36,752 - INFO - ===== 3. Splitting train/validation sets =====
+2025-12-29 20:36:43,181 - INFO - Train/validation split done, train nnz=2423635, val nnz=619423
+2025-12-29 20:36:43,181 - INFO - ===== 3b. User grouping based on actual data distribution =====
+2025-12-29 20:36:43,195 - INFO - 重新分组结果:
+2025-12-29 20:36:43,195 - INFO -   阈值: low≤47, mid≤108, high>108
+2025-12-29 20:36:43,195 - INFO -   用户分布: low=8979(33.1%), mid=8922(32.9%), high=9194(33.9%)
+2025-12-29 20:36:43,195 - INFO - ===== 4. Algorithm placeholder =====
+2025-12-29 20:36:43,195 - INFO - ===== Fitting all models =====
+2025-12-29 20:36:43,365 - INFO - 用户组模型分配:
+2025-12-29 20:36:43,367 - INFO -   high: ['EASE', 'SLIM', 'ItemKNN', 'Graph']
+2025-12-29 20:36:43,367 - INFO -   mid: ['EASE', 'SLIM', 'ItemKNN', 'Graph']
+2025-12-29 20:36:43,367 - INFO -   low: ['EASE', 'ItemKNN', 'Graph']
+2025-12-29 20:36:43,370 - INFO - ===== Optimizing group 'high' =====
+2025-12-29 20:36:43,380 - INFO - --- Optimizing model 'EASE' ---
+2025-12-29 20:36:50,130 - INFO - Note: NumExpr detected 16 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2025-12-29 20:36:50,130 - INFO - NumExpr defaulting to 8 threads.
+2025-12-29 20:41:28,882 - INFO - ===== 1. Loading data =====
+2025-12-29 20:41:29,137 - INFO - Training data loaded, shape=(3043058, 2)
+2025-12-29 20:41:29,140 - INFO - Target users loaded, shape=(27095, 1)
+2025-12-29 20:41:29,145 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-29 20:41:29,145 - INFO - ===== 2. Building URM =====
+2025-12-29 20:41:29,180 - INFO - URM_all built, non-zero elements=3043058
+2025-12-29 20:41:29,180 - INFO - ===== 3. Splitting train/validation sets =====
+2025-12-29 20:41:54,141 - INFO - Train/validation split done, train nnz=2423635, val nnz=619423
+2025-12-29 20:41:54,141 - INFO - ===== 3b. User grouping based on actual data distribution =====
+2025-12-29 20:41:54,194 - INFO - 重新分组结果:
+2025-12-29 20:41:54,195 - INFO -   阈值: low≤47, mid≤108, high>108
+2025-12-29 20:41:54,195 - INFO -   用户分布: low=8979(33.1%), mid=8922(32.9%), high=9194(33.9%)
+2025-12-29 20:41:54,195 - INFO - ===== 4. Algorithm placeholder =====
+2025-12-29 20:41:54,195 - INFO - ===== Fitting all models =====
+2025-12-29 20:41:54,785 - INFO - 用户组模型分配:
+2025-12-29 20:41:54,794 - INFO -   high: ['EASE', 'SLIM', 'ItemKNN', 'Graph']
+2025-12-29 20:41:54,795 - INFO -   mid: ['EASE', 'SLIM', 'ItemKNN', 'Graph']
+2025-12-29 20:41:54,795 - INFO -   low: ['EASE', 'ItemKNN', 'Graph']
+2025-12-29 20:41:54,808 - INFO - ===== Optimizing group 'high' =====
+2025-12-29 20:41:54,832 - INFO - --- Optimizing model 'EASE' ---
+2025-12-29 20:42:08,823 - INFO - Note: NumExpr detected 16 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2025-12-29 20:42:08,823 - INFO - NumExpr defaulting to 8 threads.
+2025-12-29 20:56:37,951 - INFO - ===== 1. Loading data =====
+2025-12-29 20:56:38,222 - INFO - Training data loaded, shape=(3043058, 2)
+2025-12-29 20:56:38,226 - INFO - Target users loaded, shape=(27095, 1)
+2025-12-29 20:56:38,231 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-29 20:56:38,233 - INFO - ===== 2. Building URM =====
+2025-12-29 20:56:38,277 - INFO - URM_all built, non-zero elements=3043058
+2025-12-29 20:56:38,278 - INFO - ===== 3. Splitting train/validation sets =====
+2025-12-29 20:56:44,804 - INFO - Train/validation split done, train nnz=2423635, val nnz=619423
+2025-12-29 20:56:44,804 - INFO - ===== 3b. User grouping based on actual data distribution =====
+2025-12-29 20:56:44,819 - INFO - 重新分组结果:
+2025-12-29 20:56:44,819 - INFO -   阈值: low≤47, mid≤108, high>108
+2025-12-29 20:56:44,819 - INFO -   用户分布: low=8979(33.1%), mid=8922(32.9%), high=9194(33.9%)
+2025-12-29 20:56:44,819 - INFO - ===== 4. Algorithm placeholder =====
+2025-12-29 20:56:44,819 - INFO - ===== Fitting all models =====
+2025-12-29 20:56:44,955 - INFO - 用户组模型分配:
+2025-12-29 20:56:44,957 - INFO -   high: ['EASE', 'SLIM', 'ItemKNN', 'Graph']
+2025-12-29 20:56:44,958 - INFO -   mid: ['EASE', 'SLIM', 'ItemKNN', 'Graph']
+2025-12-29 20:56:44,958 - INFO -   low: ['EASE', 'ItemKNN', 'Graph']
+2025-12-29 20:56:44,961 - INFO - ===== Optimizing group 'high' =====
+2025-12-29 20:56:44,968 - INFO - --- Optimizing model 'EASE' ---
+2025-12-29 20:56:53,973 - INFO - Note: NumExpr detected 16 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2025-12-29 20:56:53,973 - INFO - NumExpr defaulting to 8 threads.
+2025-12-29 20:58:53,897 - INFO - ===== 1. Loading data =====
+2025-12-29 20:58:54,168 - INFO - Training data loaded, shape=(3043058, 2)
+2025-12-29 20:58:54,172 - INFO - Target users loaded, shape=(27095, 1)
+2025-12-29 20:58:54,178 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-29 20:58:54,178 - INFO - ===== 2. Building URM =====
+2025-12-29 20:58:54,280 - INFO - URM_all built, non-zero elements=3043058
+2025-12-29 20:58:54,280 - INFO - ===== 3. Splitting train/validation sets =====
+2025-12-29 20:59:07,463 - INFO - Train/validation split done, train nnz=2423635, val nnz=619423
+2025-12-29 20:59:07,463 - INFO - ===== 3b. User grouping based on actual data distribution =====
+2025-12-29 20:59:07,477 - INFO - 重新分组结果:
+2025-12-29 20:59:07,477 - INFO -   阈值: low≤47, mid≤108, high>108
+2025-12-29 20:59:07,477 - INFO -   用户分布: low=8979(33.1%), mid=8922(32.9%), high=9194(33.9%)
+2025-12-29 20:59:07,477 - INFO - ===== 4. Algorithm placeholder =====
+2025-12-29 20:59:07,477 - INFO - ===== Fitting all models =====
+2025-12-29 20:59:07,619 - INFO - 用户组模型分配:
+2025-12-29 20:59:07,621 - INFO -   high: ['EASE', 'SLIM', 'ItemKNN', 'Graph']
+2025-12-29 20:59:07,621 - INFO -   mid: ['EASE', 'SLIM', 'ItemKNN', 'Graph']
+2025-12-29 20:59:07,621 - INFO -   low: ['EASE', 'ItemKNN', 'Graph']
+2025-12-29 20:59:07,623 - INFO - ===== Optimizing group 'high' =====
+2025-12-29 20:59:07,631 - INFO - --- Optimizing model 'EASE' ---
+2025-12-29 20:59:14,773 - INFO - Note: NumExpr detected 16 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2025-12-29 20:59:14,773 - INFO - NumExpr defaulting to 8 threads.
+2025-12-29 21:02:59,427 - INFO - ===== 1. Loading data =====
+2025-12-29 21:02:59,681 - INFO - Training data loaded, shape=(3043058, 2)
+2025-12-29 21:02:59,685 - INFO - Target users loaded, shape=(27095, 1)
+2025-12-29 21:02:59,691 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-29 21:02:59,691 - INFO - ===== 2. Building URM =====
+2025-12-29 21:02:59,731 - INFO - URM_all built, non-zero elements=3043058
+2025-12-29 21:02:59,731 - INFO - ===== 3. Splitting train/validation sets =====
+2025-12-29 21:03:06,078 - INFO - Train/validation split done, train nnz=2423635, val nnz=619423
+2025-12-29 21:03:06,078 - INFO - ===== 3b. User grouping based on actual data distribution =====
+2025-12-29 21:03:06,093 - INFO - 重新分组结果:
+2025-12-29 21:03:06,093 - INFO -   阈值: low≤47, mid≤108, high>108
+2025-12-29 21:03:06,093 - INFO -   用户分布: low=8979(33.1%), mid=8922(32.9%), high=9194(33.9%)
+2025-12-29 21:03:06,093 - INFO - ===== 4. Algorithm placeholder =====
+2025-12-29 21:03:06,093 - INFO - ===== Fitting all models =====
+2025-12-29 21:03:06,242 - INFO - 用户组模型分配:
+2025-12-29 21:03:06,244 - INFO -   high: ['EASE', 'SLIM', 'ItemKNN', 'Graph']
+2025-12-29 21:03:06,245 - INFO -   mid: ['EASE', 'SLIM', 'ItemKNN', 'Graph']
+2025-12-29 21:03:06,245 - INFO -   low: ['EASE', 'ItemKNN', 'Graph']
+2025-12-29 21:03:06,247 - INFO - ===== Optimizing group 'high' =====
+2025-12-29 21:03:06,254 - INFO - --- Optimizing model 'EASE' ---
+2025-12-29 21:03:16,306 - INFO - Note: NumExpr detected 16 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2025-12-29 21:03:16,306 - INFO - NumExpr defaulting to 8 threads.
+2025-12-29 21:28:49,567 - INFO - ===== 1. Loading data =====
+2025-12-29 21:28:49,813 - INFO - Training data loaded, shape=(3043058, 2)
+2025-12-29 21:28:49,816 - INFO - Target users loaded, shape=(27095, 1)
+2025-12-29 21:28:49,821 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-29 21:28:49,821 - INFO - ===== 2. Building URM =====
+2025-12-29 21:28:49,859 - INFO - URM_all built, non-zero elements=3043058
+2025-12-29 21:28:49,859 - INFO - ===== 3. Splitting train/validation sets =====
+2025-12-29 21:28:55,993 - INFO - Train/validation split done, train nnz=2423635, val nnz=619423
+2025-12-29 21:28:55,993 - INFO - ===== 3b. User grouping based on actual data distribution =====
+2025-12-29 21:28:56,009 - INFO - 重新分组结果:
+2025-12-29 21:28:56,009 - INFO -   阈值: low≤47, mid≤108, high>108
+2025-12-29 21:28:56,009 - INFO -   用户分布: low=8979(33.1%), mid=8922(32.9%), high=9194(33.9%)
+2025-12-29 21:28:56,009 - INFO - ===== 4. Algorithm placeholder =====
+2025-12-29 21:28:56,009 - INFO - ===== Fitting all models =====
+2025-12-29 21:28:56,147 - INFO - 用户组模型分配:
+2025-12-29 21:28:56,149 - INFO -   high: ['EASE', 'SLIM', 'ItemKNN', 'Graph']
+2025-12-29 21:28:56,149 - INFO -   mid: ['EASE', 'SLIM', 'ItemKNN', 'Graph']
+2025-12-29 21:28:56,149 - INFO -   low: ['EASE', 'ItemKNN', 'Graph']
+2025-12-29 21:28:56,151 - INFO - ===== Optimizing group 'high' =====
+2025-12-29 21:28:56,157 - INFO - --- Optimizing model 'EASE' ---
+2025-12-29 21:29:07,295 - INFO - Note: NumExpr detected 16 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2025-12-29 21:29:07,295 - INFO - NumExpr defaulting to 8 threads.
+2025-12-29 21:34:32,488 - INFO - ===== 1. Loading data =====
+2025-12-29 21:34:32,711 - INFO - Training data loaded, shape=(3043058, 2)
+2025-12-29 21:34:32,714 - INFO - Target users loaded, shape=(27095, 1)
+2025-12-29 21:34:32,720 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-29 21:34:32,720 - INFO - ===== 2. Building URM =====
+2025-12-29 21:34:32,751 - INFO - URM_all built, non-zero elements=3043058
+2025-12-29 21:34:32,751 - INFO - ===== 3. Splitting train/validation sets =====
+2025-12-29 21:34:38,649 - INFO - Train/validation split done, train nnz=2423635, val nnz=619423
+2025-12-29 21:34:38,650 - INFO - ===== 3b. User grouping based on actual data distribution =====
+2025-12-29 21:34:38,662 - INFO - 重新分组结果:
+2025-12-29 21:34:38,662 - INFO -   阈值: low≤47, mid≤108, high>108
+2025-12-29 21:34:38,662 - INFO -   用户分布: low=8979(33.1%), mid=8922(32.9%), high=9194(33.9%)
+2025-12-29 21:34:38,662 - INFO - ===== 4. Algorithm placeholder =====
+2025-12-29 21:34:38,662 - INFO - ===== Fitting all models =====
+2025-12-29 21:34:38,793 - INFO - 用户组模型分配:
+2025-12-29 21:34:38,795 - INFO -   high: ['EASE', 'SLIM', 'ItemKNN', 'Graph']
+2025-12-29 21:34:38,796 - INFO -   mid: ['EASE', 'SLIM', 'ItemKNN', 'Graph']
+2025-12-29 21:34:38,796 - INFO -   low: ['EASE', 'ItemKNN', 'Graph']
+2025-12-29 21:34:38,797 - INFO - ===== Optimizing group 'high' =====
+2025-12-29 21:34:38,804 - INFO - --- Optimizing model 'EASE' ---
+2025-12-29 21:34:47,753 - INFO - Note: NumExpr detected 16 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2025-12-29 21:34:47,754 - INFO - NumExpr defaulting to 8 threads.
+2025-12-29 21:50:45,851 - INFO - ===== 1. Loading data =====
+2025-12-29 21:50:46,104 - INFO - Training data loaded, shape=(3043058, 2)
+2025-12-29 21:50:46,106 - INFO - Target users loaded, shape=(27095, 1)
+2025-12-29 21:50:46,111 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-29 21:50:46,112 - INFO - ===== 2. Building URM =====
+2025-12-29 21:50:46,146 - INFO - URM_all built, non-zero elements=3043058
+2025-12-29 21:50:46,146 - INFO - ===== 3. Splitting train/validation sets =====
+2025-12-29 21:50:52,591 - INFO - Train/validation split done, train nnz=2423635, val nnz=619423
+2025-12-29 21:50:52,591 - INFO - ===== 3b. User grouping based on actual data distribution =====
+2025-12-29 21:50:52,605 - INFO - 重新分组结果:
+2025-12-29 21:50:52,605 - INFO -   阈值: low≤47, mid≤108, high>108
+2025-12-29 21:50:52,605 - INFO -   用户分布: low=8979(33.1%), mid=8922(32.9%), high=9194(33.9%)
+2025-12-29 21:50:52,605 - INFO - ===== 4. Algorithm placeholder =====
+2025-12-29 21:50:52,605 - INFO - ===== Fitting all models =====
+2025-12-29 21:50:52,748 - INFO - 用户组模型分配:
+2025-12-29 21:50:52,751 - INFO -   high: ['EASE', 'SLIM', 'ItemKNN', 'Graph']
+2025-12-29 21:50:52,751 - INFO -   mid: ['EASE', 'SLIM', 'ItemKNN', 'Graph']
+2025-12-29 21:50:52,751 - INFO -   low: ['EASE', 'ItemKNN', 'Graph']
+2025-12-29 21:50:52,754 - INFO - ===== Optimizing group 'high' =====
+2025-12-29 21:53:29,483 - INFO - --- Optimizing model 'EASE' ---
+2025-12-29 21:54:00,551 - INFO - Note: NumExpr detected 16 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2025-12-29 21:54:00,551 - INFO - NumExpr defaulting to 8 threads.
+2025-12-29 21:54:57,597 - INFO - ===== 1. Loading data =====
+2025-12-29 21:54:57,856 - INFO - Training data loaded, shape=(3043058, 2)
+2025-12-29 21:54:57,859 - INFO - Target users loaded, shape=(27095, 1)
+2025-12-29 21:54:57,864 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-29 21:54:57,864 - INFO - ===== 2. Building URM =====
+2025-12-29 21:54:57,903 - INFO - URM_all built, non-zero elements=3043058
+2025-12-29 21:54:57,903 - INFO - ===== 3. Splitting train/validation sets =====
+2025-12-29 21:55:05,104 - INFO - Train/validation split done, train nnz=2423635, val nnz=619423
+2025-12-29 21:55:05,104 - INFO - ===== 3b. User grouping based on actual data distribution =====
+2025-12-29 21:55:05,118 - INFO - 重新分组结果:
+2025-12-29 21:55:05,118 - INFO -   阈值: low≤47, mid≤108, high>108
+2025-12-29 21:55:05,118 - INFO -   用户分布: low=8979(33.1%), mid=8922(32.9%), high=9194(33.9%)
+2025-12-29 22:40:18,886 - INFO - ===== 1. Loading data =====
+2025-12-29 22:40:19,155 - INFO - Training data loaded, shape=(3043058, 2)
+2025-12-29 22:40:19,158 - INFO - Target users loaded, shape=(27095, 1)
+2025-12-29 22:40:19,164 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-29 22:40:19,164 - INFO - ===== 2. Building URM =====
+2025-12-29 22:40:19,208 - INFO - URM_all built, non-zero elements=3043058
+2025-12-29 22:40:19,209 - INFO - ===== 3. Splitting train/validation sets =====
+2025-12-29 22:40:26,584 - INFO - Train/validation split done, train nnz=2423635, val nnz=619423
+2025-12-29 22:40:26,584 - INFO - ===== 3b. User grouping based on actual data distribution =====

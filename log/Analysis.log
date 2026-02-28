@@ -1,0 +1,53 @@
+=============================== NEW RUN ===============================
+
+2025-12-28 21:01:51,386 - INFO - ===== 1. Loading data =====
+2025-12-28 21:01:51,613 - INFO - Training data loaded successfully, shape=(3043058, 2)
+2025-12-28 21:01:51,613 - INFO - Total interactions: 3043058
+2025-12-28 21:01:51,645 - INFO - Total users: 27095
+2025-12-28 21:01:51,675 - INFO - Total items: 6969
+2025-12-28 21:01:51,676 - INFO - ===== 2. User interactions =====
+2025-12-28 21:01:51,727 - INFO - ========== USER STATISTICS ==========
+2025-12-28 21:01:51,727 - INFO - User with MOST interactions : 16264 (5285 interactions)
+2025-12-28 21:01:51,728 - INFO - User with LEAST interactions: 1476 (14 interactions)
+2025-12-28 21:01:51,728 - INFO - Average interactions per user: 112.31
+2025-12-28 21:01:51,728 - INFO - Variance of interactions per user: 16314.87
+2025-12-28 21:01:51,728 - INFO - User interaction distribution (describe):
+2025-12-28 21:01:51,730 - INFO - 
+count    27095.000000
+mean       112.310685
+std        127.729669
+min         14.000000
+25%         38.000000
+50%         71.000000
+75%        139.000000
+max       5285.000000
+dtype: float64
+2025-12-28 21:01:51,730 - INFO - ===== 3. Item interactions =====
+2025-12-28 21:01:51,794 - INFO - ========== ITEM STATISTICS ==========
+2025-12-28 21:01:51,794 - INFO - Most viewed item : 2556 (13299 views)
+2025-12-28 21:01:51,794 - INFO - Least viewed item: 3934 (10 views)
+2025-12-28 21:01:51,794 - INFO - Average views per item: 436.66
+2025-12-28 21:01:51,794 - INFO - Variance of views per item: 837076.61
+2025-12-28 21:01:51,794 - INFO - Item interaction distribution (describe):
+2025-12-28 21:01:51,796 - INFO - 
+count     6969.000000
+mean       436.656335
+std        914.918910
+min         10.000000
+25%         39.000000
+50%         99.000000
+75%        393.000000
+max      13299.000000
+dtype: float64
+2025-12-28 21:01:51,796 - INFO - ===== 4. User interaction bins =====
+2025-12-28 21:01:51,816 - INFO - Note: NumExpr detected 16 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2025-12-28 21:01:51,816 - INFO - NumExpr defaulting to 8 threads.
+2025-12-28 21:01:51,821 - INFO - User interactions by frequency bin:
+2025-12-28 21:01:51,822 - INFO - 1-5 interactions: 0 users
+2025-12-28 21:01:51,822 - INFO - 6-10 interactions: 0 users
+2025-12-28 21:01:51,822 - INFO - 11-20 interactions: 1126 users
+2025-12-28 21:01:51,822 - INFO - 21-50 interactions: 8502 users
+2025-12-28 21:01:51,822 - INFO - 51-100 interactions: 7543 users
+2025-12-28 21:01:51,822 - INFO - 101-200 interactions: 6082 users
+2025-12-28 21:01:51,822 - INFO - 201-500 interactions: 3363 users
+2025-12-28 21:01:51,822 - INFO - 501-5285 interactions: 479 users

@@ -1,0 +1,165 @@
+2025-12-30 02:38:46,610 - INFO - ======================================= Start NEW =====================================
+2025-12-30 02:38:46,610 - INFO - ===== 1. Loading data =====
+2025-12-30 02:38:46,912 - INFO - Training data loaded, shape=(3043058, 2)
+2025-12-30 02:38:46,916 - INFO - Target users loaded, shape=(27095, 1)
+2025-12-30 02:38:46,921 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-30 02:38:46,921 - INFO - ===== 2. Building URM =====
+2025-12-30 02:38:46,964 - INFO - URM_all built, non-zero elements=3043058
+2025-12-30 02:38:46,964 - INFO - ===== 3. Splitting train/validation sets =====
+2025-12-30 02:38:56,966 - INFO - Train/validation split done, train nnz=2423635, val nnz=619423
+2025-12-30 02:38:56,966 - INFO - ===== 3b. User grouping based on actual data distribution =====
+2025-12-30 02:38:56,985 - INFO - User grouping results:
+2025-12-30 02:38:56,985 - INFO -   Thresholds: low <= 47, mid <= 108, high > 108
+2025-12-30 02:38:56,985 - INFO -   Group distribution: low=8979 (33.1%), mid=8922 (32.9%), high=9194 (33.9%)
+2025-12-30 02:38:56,985 - INFO - ===== 3c. Saving user groups to CSV =====
+2025-12-30 02:38:57,016 - INFO - User groups CSV saved at: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\user_groups.csv
+2025-12-30 02:38:57,016 - INFO - ===== 4. Initializing models with fixed parameters =====
+2025-12-30 02:38:57,016 - INFO - Weights per group initialized.
+2025-12-30 02:53:32,213 - INFO - All models initialized with fixed parameters.
+2025-12-30 02:54:18,796 - INFO - Recall@20 for group low: 0.1770
+2025-12-30 02:56:15,616 - INFO - Recall@20 for group mid: 0.1078
+2025-12-30 02:59:59,158 - INFO - Recall@20 for group high: 0.0603
+2025-12-30 03:05:34,472 - INFO - Submission file generated at: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\TEST-submission.csv
+2025-12-30 03:05:34,472 - INFO - ===== 1. Dataset statistics =====
+2025-12-30 05:32:07,677 - INFO - 
+============================ Start NEW ===========================
+2025-12-30 05:32:07,677 - INFO - ===== 1. Loading data =====
+2025-12-30 05:32:07,984 - INFO - Training data loaded, shape=(3043058, 2)
+2025-12-30 05:32:07,987 - INFO - Target users loaded, shape=(27095, 1)
+2025-12-30 05:32:07,992 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-30 05:32:07,993 - INFO - ===== 2. Building URM =====
+2025-12-30 05:32:08,037 - INFO - URM_all built, non-zero elements=3043058
+2025-12-30 05:32:08,037 - INFO - ===== 3. Splitting train/validation sets =====
+2025-12-30 05:32:17,297 - INFO - Train/validation split done, train nnz=2423635, val nnz=619423
+2025-12-30 05:32:17,297 - INFO - ===== 3b. User grouping based on actual data distribution =====
+2025-12-30 05:32:17,314 - INFO - User grouping results:
+2025-12-30 05:32:17,314 - INFO -   Thresholds: low <= 47, mid <= 108, high > 108
+2025-12-30 05:32:17,314 - INFO -   Group distribution: low=8979 (33.1%), mid=8922 (32.9%), high=9194 (33.9%)
+2025-12-30 05:32:17,314 - INFO - ===== 3c. Saving user groups to CSV =====
+2025-12-30 05:32:17,337 - INFO - User groups CSV saved at: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\user_groups.csv
+2025-12-30 05:32:17,337 - INFO - ===== 4. Initializing models with fixed parameters =====
+2025-12-30 05:32:17,337 - INFO - Weights per group initialized.
+2025-12-30 05:34:45,753 - INFO - 
+============================ Start NEW ===========================
+2025-12-30 05:34:45,754 - INFO - ===== 1. Loading data =====
+2025-12-30 05:34:46,075 - INFO - Training data loaded, shape=(3043058, 2)
+2025-12-30 05:34:46,081 - INFO - Target users loaded, shape=(27095, 1)
+2025-12-30 05:34:46,087 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-30 05:34:46,087 - INFO - ===== 2. Building URM =====
+2025-12-30 05:34:46,133 - INFO - URM_all built, non-zero elements=3043058
+2025-12-30 05:34:46,133 - INFO - ===== 3. Splitting train/validation sets =====
+2025-12-30 05:34:56,483 - INFO - Train/validation split done, train nnz=2423635, val nnz=619423
+2025-12-30 05:34:56,483 - INFO - ===== 3b. User grouping based on actual data distribution =====
+2025-12-30 05:34:56,503 - INFO - User grouping results:
+2025-12-30 05:34:56,503 - INFO -   Thresholds: low <= 47, mid <= 108, high > 108
+2025-12-30 05:34:56,503 - INFO -   Group distribution: low=8979 (33.1%), mid=8922 (32.9%), high=9194 (33.9%)
+2025-12-30 05:34:56,503 - INFO - ===== 3c. Saving user groups to CSV =====
+2025-12-30 05:34:56,531 - INFO - User groups CSV saved at: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\user_groups.csv
+2025-12-30 05:34:56,531 - INFO - ===== 4. Initializing models with fixed parameters =====
+2025-12-30 05:34:56,531 - INFO - Weights per group initialized.
+2025-12-30 05:43:16,662 - INFO - 
+============================ Start NEW ===========================
+2025-12-30 05:43:16,662 - INFO - ===== 1. Loading data =====
+2025-12-30 05:43:17,082 - INFO - Training data loaded, shape=(3043058, 2)
+2025-12-30 05:43:17,087 - INFO - Target users loaded, shape=(27095, 1)
+2025-12-30 05:43:17,093 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-30 05:43:17,093 - INFO - ===== 2. Building URM =====
+2025-12-30 05:43:17,138 - INFO - URM_all built, non-zero elements=3043058
+2025-12-30 05:43:17,138 - INFO - ===== 3. Splitting train/validation sets =====
+2025-12-30 05:43:27,801 - INFO - Train/validation split done, train nnz=2423635, val nnz=619423
+2025-12-30 05:43:27,801 - INFO - ===== 3b. User grouping based on actual data distribution =====
+2025-12-30 05:43:27,820 - INFO - User grouping results:
+2025-12-30 05:43:27,821 - INFO -   Thresholds: low <= 47, mid <= 108, high > 108
+2025-12-30 05:43:27,821 - INFO -   Group distribution: low=8979 (33.1%), mid=8922 (32.9%), high=9194 (33.9%)
+2025-12-30 05:43:27,821 - INFO - ===== 3c. Saving user groups to CSV =====
+2025-12-30 05:43:27,846 - INFO - User groups CSV saved at: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\user_groups.csv
+2025-12-30 05:43:27,846 - INFO - ===== 4. Initializing models with fixed parameters =====
+2025-12-30 05:48:01,625 - INFO - 
+============================ Start NEW ===========================
+2025-12-30 05:48:01,625 - INFO - ===== 1. Loading data =====
+2025-12-30 05:48:02,744 - INFO - Training data loaded, shape=(3043058, 2)
+2025-12-30 05:48:02,756 - INFO - Target users loaded, shape=(27095, 1)
+2025-12-30 05:48:02,777 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-30 05:48:02,778 - INFO - ===== 2. Building URM =====
+2025-12-30 05:48:02,917 - INFO - URM_all built, non-zero elements=3043058
+2025-12-30 05:48:02,917 - INFO - ===== 3. Splitting train/validation sets =====
+2025-12-30 05:48:43,081 - INFO - Train/validation split done, train nnz=2423635, val nnz=619423
+2025-12-30 05:48:43,081 - INFO - ===== 3b. User grouping based on actual data distribution =====
+2025-12-30 05:48:43,144 - INFO - User grouping results:
+2025-12-30 05:48:43,145 - INFO -   Thresholds: low <= 47, mid <= 108, high > 108
+2025-12-30 05:48:43,145 - INFO -   Group distribution: low=8979 (33.1%), mid=8922 (32.9%), high=9194 (33.9%)
+2025-12-30 05:48:43,146 - INFO - ===== 3c. Saving user groups to CSV =====
+2025-12-30 05:48:43,224 - INFO - User groups CSV saved at: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\user_groups.csv
+2025-12-30 05:48:43,224 - INFO - ===== 4. Initializing models with fixed parameters =====
+2025-12-30 05:49:46,402 - INFO - 
+============================ Start NEW ===========================
+2025-12-30 05:49:46,402 - INFO - ===== 1. Loading data =====
+2025-12-30 05:49:46,744 - INFO - Training data loaded, shape=(3043058, 2)
+2025-12-30 05:49:46,748 - INFO - Target users loaded, shape=(27095, 1)
+2025-12-30 05:49:46,753 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-30 05:49:46,753 - INFO - ===== 2. Building URM =====
+2025-12-30 05:49:46,801 - INFO - URM_all built, non-zero elements=3043058
+2025-12-30 05:49:46,801 - INFO - ===== 3. Splitting train/validation sets =====
+2025-12-30 05:50:24,881 - INFO - Train/validation split done, train nnz=2423635, val nnz=619423
+2025-12-30 05:50:24,882 - INFO - ===== 3b. User grouping based on actual data distribution =====
+2025-12-30 05:50:24,934 - INFO - User grouping results:
+2025-12-30 05:50:24,934 - INFO -   Thresholds: low <= 47, mid <= 108, high > 108
+2025-12-30 05:50:24,935 - INFO -   Group distribution: low=8979 (33.1%), mid=8922 (32.9%), high=9194 (33.9%)
+2025-12-30 05:50:24,935 - INFO - ===== 3c. Saving user groups to CSV =====
+2025-12-30 05:50:25,025 - INFO - User groups CSV saved at: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\user_groups.csv
+2025-12-30 05:50:25,025 - INFO - ===== 4. Initializing models with fixed parameters =====
+2025-12-30 05:59:28,757 - INFO - 
+============================ Start NEW ===========================
+2025-12-30 05:59:28,757 - INFO - ===== 1. Loading data =====
+2025-12-30 05:59:29,058 - INFO - Training data loaded, shape=(3043058, 2)
+2025-12-30 05:59:29,062 - INFO - Target users loaded, shape=(27095, 1)
+2025-12-30 05:59:29,067 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-30 05:59:29,068 - INFO - ===== 2. Building URM =====
+2025-12-30 05:59:29,112 - INFO - URM_all built, non-zero elements=3043058
+2025-12-30 05:59:29,112 - INFO - ===== 3. Splitting train/validation sets =====
+2025-12-30 06:00:02,980 - INFO - Train/validation split done, train nnz=2423635, val nnz=619423
+2025-12-30 06:00:02,981 - INFO - ===== 3b. User grouping based on actual data distribution =====
+2025-12-30 06:00:03,048 - INFO - User grouping results:
+2025-12-30 06:00:03,048 - INFO -   Thresholds: low <= 47, mid <= 108, high > 108
+2025-12-30 06:00:03,049 - INFO -   Group distribution: low=8979 (33.1%), mid=8922 (32.9%), high=9194 (33.9%)
+2025-12-30 06:00:03,049 - INFO - ===== 3c. Saving user groups to CSV =====
+2025-12-30 06:00:03,116 - INFO - User groups CSV saved at: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\user_groups.csv
+2025-12-30 06:00:03,116 - INFO - ===== 4. Initializing models with fixed parameters =====
+2025-12-30 06:14:29,042 - INFO - 
+============================ Start NEW ===========================
+2025-12-30 06:14:29,042 - INFO - ===== 1. Loading data =====
+2025-12-30 06:14:29,414 - INFO - Training data loaded, shape=(3043058, 2)
+2025-12-30 06:14:29,422 - INFO - Target users loaded, shape=(27095, 1)
+2025-12-30 06:14:29,428 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-30 06:14:29,428 - INFO - ===== 2. Building URM =====
+2025-12-30 06:14:29,485 - INFO - URM_all built, non-zero elements=3043058
+2025-12-30 06:14:29,485 - INFO - ===== 3. Splitting train/validation sets =====
+2025-12-30 06:14:58,726 - INFO - Train/validation split done, train nnz=2423635, val nnz=619423
+2025-12-30 06:14:58,727 - INFO - ===== 3b. User grouping based on actual data distribution =====
+2025-12-30 06:14:58,764 - INFO - User grouping results:
+2025-12-30 06:14:58,765 - INFO -   Thresholds: low <= 47, mid <= 108, high > 108
+2025-12-30 06:14:58,765 - INFO -   Group distribution: low=8979 (33.1%), mid=8922 (32.9%), high=9194 (33.9%)
+2025-12-30 06:14:58,765 - INFO - ===== 3c. Saving user groups to CSV =====
+2025-12-30 06:14:58,827 - INFO - User groups CSV saved at: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\user_groups.csv
+2025-12-30 06:14:58,827 - INFO - ===== 4. Initializing models with fixed parameters =====
+2025-12-30 06:36:59,562 - INFO - 
+============================ Start NEW ===========================
+2025-12-30 06:36:59,563 - INFO - ===== 1. Loading data =====
+2025-12-30 06:36:59,865 - INFO - Training data loaded, shape=(3043058, 2)
+2025-12-30 06:36:59,870 - INFO - Target users loaded, shape=(27095, 1)
+2025-12-30 06:36:59,877 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-30 06:36:59,878 - INFO - ===== 2. Building URM =====
+2025-12-30 06:36:59,927 - INFO - URM_all built, non-zero elements=3043058
+2025-12-30 06:36:59,927 - INFO - ===== 3. Splitting train/validation sets =====
+2025-12-30 06:37:34,370 - INFO - Train/validation split done, train nnz=2423635, val nnz=619423
+2025-12-30 06:37:34,370 - INFO - ===== 3b. User grouping based on actual data distribution =====
+2025-12-30 06:37:34,397 - INFO - User grouping results:
+2025-12-30 06:37:34,397 - INFO -   Thresholds: low <= 47, mid <= 108, high > 108
+2025-12-30 06:37:34,397 - INFO -   Group distribution: low=8979 (33.1%), mid=8922 (32.9%), high=9194 (33.9%)
+2025-12-30 06:37:34,397 - INFO - ===== 3c. Saving user groups to CSV =====
+2025-12-30 06:37:34,425 - INFO - User groups CSV saved at: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\user_groups.csv
+2025-12-30 06:37:34,426 - INFO - ===== 4. Initializing models with fixed parameters =====
+2025-12-30 07:13:06,020 - INFO - Models initialized
+2025-12-30 07:13:06,020 - INFO - ===== 9. Bayesian optimization of weights =====
+2025-12-30 07:13:06,020 - INFO - ===== 9. Bayesian optimization of EASE per group =====
+2025-12-30 07:13:06,020 - INFO - --- Optimizing EASE for group low ---

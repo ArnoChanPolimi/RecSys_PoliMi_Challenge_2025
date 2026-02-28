@@ -1,0 +1,41 @@
+2026-01-03 15:54:23,708 - INFO - topK=50, shrink=50, fw=none -> Recall@20=0.0803
+2026-01-03 15:54:44,962 - INFO - topK=50, shrink=50, fw=BM25 -> Recall@20=0.0743
+2026-01-03 15:55:06,867 - INFO - topK=50, shrink=50, fw=TF-IDF -> Recall@20=0.0814
+2026-01-03 15:55:31,482 - INFO - topK=50, shrink=100, fw=none -> Recall@20=0.0794
+2026-01-03 15:55:53,262 - INFO - topK=50, shrink=100, fw=BM25 -> Recall@20=0.0741
+2026-01-03 15:56:16,055 - INFO - topK=50, shrink=100, fw=TF-IDF -> Recall@20=0.0814
+2026-01-03 15:56:41,201 - INFO - topK=50, shrink=150, fw=none -> Recall@20=0.0789
+2026-01-03 15:57:03,181 - INFO - topK=50, shrink=150, fw=BM25 -> Recall@20=0.0741
+2026-01-03 15:57:26,176 - INFO - topK=50, shrink=150, fw=TF-IDF -> Recall@20=0.0812
+2026-01-03 15:57:52,642 - INFO - topK=100, shrink=50, fw=none -> Recall@20=0.0811
+2026-01-03 15:58:17,237 - INFO - topK=100, shrink=50, fw=BM25 -> Recall@20=0.0786
+2026-01-03 15:58:42,228 - INFO - topK=100, shrink=50, fw=TF-IDF -> Recall@20=0.0820
+2026-01-03 15:59:09,626 - INFO - topK=100, shrink=100, fw=none -> Recall@20=0.0801
+2026-01-03 15:59:34,488 - INFO - topK=100, shrink=100, fw=BM25 -> Recall@20=0.0784
+2026-01-03 16:00:00,233 - INFO - topK=100, shrink=100, fw=TF-IDF -> Recall@20=0.0819
+2026-01-03 16:00:28,406 - INFO - topK=100, shrink=150, fw=none -> Recall@20=0.0794
+2026-01-03 16:00:53,503 - INFO - topK=100, shrink=150, fw=BM25 -> Recall@20=0.0782
+2026-01-03 16:01:19,681 - INFO - topK=100, shrink=150, fw=TF-IDF -> Recall@20=0.0818
+2026-01-03 16:01:50,889 - INFO - topK=200, shrink=50, fw=none -> Recall@20=0.0798
+2026-01-03 16:02:20,058 - INFO - topK=200, shrink=50, fw=BM25 -> Recall@20=0.0816
+2026-01-03 16:02:49,821 - INFO - topK=200, shrink=50, fw=TF-IDF -> Recall@20=0.0806
+2026-01-03 16:03:21,795 - INFO - topK=200, shrink=100, fw=none -> Recall@20=0.0789
+2026-01-03 16:03:51,691 - INFO - topK=200, shrink=100, fw=BM25 -> Recall@20=0.0816
+2026-01-03 16:04:22,342 - INFO - topK=200, shrink=100, fw=TF-IDF -> Recall@20=0.0805
+2026-01-03 16:04:55,548 - INFO - topK=200, shrink=150, fw=none -> Recall@20=0.0783
+2026-01-03 16:05:24,989 - INFO - topK=200, shrink=150, fw=BM25 -> Recall@20=0.0812
+2026-01-03 16:05:55,402 - INFO - topK=200, shrink=150, fw=TF-IDF -> Recall@20=0.0804
+2026-01-03 16:05:55,403 - INFO - Best parameters: topK=100, shrink=50, fw=TF-IDF -> Recall@20=0.0820
+2026-01-03 18:21:43,995 - INFO - 开始贝叶斯优化搜索...
+2026-01-03 18:52:28,532 - INFO - 开始贝叶斯优化搜索...
+2026-01-03 18:52:30,962 - INFO - 贝叶斯优化最佳参数: None
+2026-01-03 18:52:30,962 - INFO - 最佳Recall@20: 0.0000
+2026-01-03 18:52:30,963 - INFO - 使用最佳参数训练最终模型...
+2026-01-03 18:55:40,462 - INFO - 贝叶斯优化最佳参数: {'topK': 161, 'shrink': 728.4425779375352, 'feature_weighting': 'TF-IDF', 'similarity': 'euclidean', 'normalize': False}
+2026-01-03 18:55:40,462 - INFO - 最佳Recall@20: 0.088592
+2026-01-03 19:02:28,096 - INFO - 贝叶斯优化最佳参数: {'topK': 10, 'shrink': 1000.0, 'feature_weighting': 'TF-IDF', 'similarity': 'euclidean', 'normalize': False}
+2026-01-03 19:02:28,096 - INFO - 最佳Recall@20: 0.000000
+2026-01-03 19:46:36,578 - INFO - 贝叶斯优化最佳参数: {'topK': 141, 'shrink': 1000.0, 'feature_weighting': 'BM25', 'similarity': 'dice', 'normalize': False}
+2026-01-03 19:46:36,579 - INFO - 最佳Recall@20: 0.091077
+2026-01-03 20:33:10,725 - INFO - 贝叶斯优化最佳参数: {'topK': 10, 'shrink': 1923.0758147662173, 'feature_weighting': 'none', 'similarity': 'euclidean', 'normalize': False}
+2026-01-03 20:33:10,726 - INFO - 最佳Recall@20: 0.106438

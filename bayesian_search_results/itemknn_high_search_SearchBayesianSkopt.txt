@@ -1,0 +1,271 @@
+SearchBayesianSkopt: Config 0 Exception. Config: {'topK': 393, 'shrink': 364, 'feature_weighting': 'none', 'similarity': 'dice', 'normalize': True} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 1 Exception. Config: {'topK': 226, 'shrink': 944, 'feature_weighting': 'TF-IDF', 'similarity': 'dice', 'normalize': True} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 2 Exception. Config: {'topK': 29, 'shrink': 34, 'feature_weighting': 'BM25', 'similarity': 'jaccard', 'normalize': True} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 3 Exception. Config: {'topK': 381, 'shrink': 20, 'feature_weighting': 'BM25', 'similarity': 'dice', 'normalize': True} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 4 Exception. Config: {'topK': 471, 'shrink': 807, 'feature_weighting': 'TF-IDF', 'similarity': 'euclidean', 'normalize': False} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 5 Exception. Config: {'topK': 137, 'shrink': 625, 'feature_weighting': 'TF-IDF', 'similarity': 'euclidean', 'normalize': False} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 6 Exception. Config: {'topK': 292, 'shrink': 901, 'feature_weighting': 'BM25', 'similarity': 'cosine', 'normalize': True} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 7 Exception. Config: {'topK': 28, 'shrink': 10, 'feature_weighting': 'TF-IDF', 'similarity': 'dice', 'normalize': True} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 8 Exception. Config: {'topK': 399, 'shrink': 57, 'feature_weighting': 'none', 'similarity': 'jaccard', 'normalize': True} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 9 Exception. Config: {'topK': 276, 'shrink': 945, 'feature_weighting': 'BM25', 'similarity': 'cosine', 'normalize': True} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 10 Exception. Config: {'topK': 388, 'shrink': 197, 'feature_weighting': 'none', 'similarity': 'cosine', 'normalize': True} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 11 Exception. Config: {'topK': 285, 'shrink': 148, 'feature_weighting': 'none', 'similarity': 'jaccard', 'normalize': True} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 12 Exception. Config: {'topK': 397, 'shrink': 309, 'feature_weighting': 'TF-IDF', 'similarity': 'cosine', 'normalize': True} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 13 Exception. Config: {'topK': 331, 'shrink': 684, 'feature_weighting': 'TF-IDF', 'similarity': 'dice', 'normalize': True} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 14 Exception. Config: {'topK': 202, 'shrink': 862, 'feature_weighting': 'BM25', 'similarity': 'jaccard', 'normalize': True} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 0 Exception. Config: {'topK': 344, 'shrink': 660, 'feature_weighting': 'none', 'similarity': 'dice', 'normalize': True} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 1 Exception. Config: {'topK': 351, 'shrink': 795, 'feature_weighting': 'BM25', 'similarity': 'dice', 'normalize': False} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 2 Exception. Config: {'topK': 369, 'shrink': 367, 'feature_weighting': 'TF-IDF', 'similarity': 'cosine', 'normalize': True} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 3 Exception. Config: {'topK': 49, 'shrink': 262, 'feature_weighting': 'BM25', 'similarity': 'euclidean', 'normalize': True} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 4 Exception. Config: {'topK': 460, 'shrink': 500, 'feature_weighting': 'none', 'similarity': 'dice', 'normalize': False} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 5 Exception. Config: {'topK': 62, 'shrink': 88, 'feature_weighting': 'TF-IDF', 'similarity': 'cosine', 'normalize': True} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 6 Exception. Config: {'topK': 186, 'shrink': 718, 'feature_weighting': 'TF-IDF', 'similarity': 'cosine', 'normalize': True} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 7 Exception. Config: {'topK': 120, 'shrink': 463, 'feature_weighting': 'none', 'similarity': 'jaccard', 'normalize': False} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 8 Exception. Config: {'topK': 430, 'shrink': 389, 'feature_weighting': 'TF-IDF', 'similarity': 'jaccard', 'normalize': False} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 9 Exception. Config: {'topK': 394, 'shrink': 860, 'feature_weighting': 'none', 'similarity': 'jaccard', 'normalize': False} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 10 Exception. Config: {'topK': 142, 'shrink': 68, 'feature_weighting': 'none', 'similarity': 'jaccard', 'normalize': True} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 11 Exception. Config: {'topK': 402, 'shrink': 758, 'feature_weighting': 'TF-IDF', 'similarity': 'euclidean', 'normalize': False} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 12 Exception. Config: {'topK': 92, 'shrink': 152, 'feature_weighting': 'BM25', 'similarity': 'cosine', 'normalize': True} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 13 Exception. Config: {'topK': 271, 'shrink': 979, 'feature_weighting': 'BM25', 'similarity': 'euclidean', 'normalize': True} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 14 Exception. Config: {'topK': 492, 'shrink': 272, 'feature_weighting': 'none', 'similarity': 'cosine', 'normalize': False} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Search interrupted. No valid config was found during the initial random initialization

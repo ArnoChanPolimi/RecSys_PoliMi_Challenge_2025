@@ -1,0 +1,9 @@
+2026-01-01 21:02:09,974 - INFO - Training data: (3043058, 2), Target users: (27095, 1)
+2026-01-01 21:02:09,974 - INFO - Number of users: 27095, Number of items: 6969
+2026-01-01 21:02:10,007 - INFO - URM_all built with 3043058 interactions
+2026-01-01 21:02:10,015 - INFO - User grouping done: counts per group
+2026-01-01 21:02:10,016 - INFO - low: 8979 users
+2026-01-01 21:02:10,017 - INFO - mid: 8922 users
+2026-01-01 21:02:10,017 - INFO - high: 9194 users
+2026-01-01 21:02:10,805 - INFO - Train/val split done: train 3015963, val 27095
+2026-01-01 21:21:12,235 - INFO - All models trained with fixed parameters

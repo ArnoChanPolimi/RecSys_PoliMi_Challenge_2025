@@ -1,0 +1,34 @@
+# ==========================================
+# DATA FILES (The 1.6GB Problem)
+# ==========================================
+*.csv
+*.zip
+*.gz
+*.7z
+*.rar
+data/
+datasets/
+Data_manager_split_datasets/
+Data_manager_offline_datasets/
+result_experiments/
+.history/
+slides/
+
+# ==========================================
+# Cython & Compiled Files
+# ==========================================
+**/Cython/*.pyd
+**/Cython/*.so
+**/Cython/*.html
+**/Cython/*.c
+**/Cython/build/
+*.py[cod]
+__pycache__/
+
+# ==========================================
+# IDE & System
+# ==========================================
+.idea/
+.vscode/
+.DS_Store
+*.swp

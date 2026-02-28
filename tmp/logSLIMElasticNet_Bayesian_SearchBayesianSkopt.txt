@@ -1,0 +1,699 @@
+SearchBayesianSkopt: Config 0 Exception. Config: {'topK': 347, 'l1_ratio': 0.2236518311115466, 'alpha': 0.8216534747544405, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_base.py", line 771, in __getattr__
+    raise AttributeError(attr + " not found")
+AttributeError: CONSTRUCTOR_POSITIONAL_ARGS not found
+
+SearchBayesianSkopt: Config 1 Exception. Config: {'topK': 220, 'l1_ratio': 0.00024533255656832085, 'alpha': 0.0010189104945841822, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_base.py", line 771, in __getattr__
+    raise AttributeError(attr + " not found")
+AttributeError: CONSTRUCTOR_POSITIONAL_ARGS not found
+
+SearchBayesianSkopt: Config 2 Exception. Config: {'topK': 407, 'l1_ratio': 0.07616472955413517, 'alpha': 0.0003766364704317633, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_base.py", line 771, in __getattr__
+    raise AttributeError(attr + " not found")
+AttributeError: CONSTRUCTOR_POSITIONAL_ARGS not found
+
+SearchBayesianSkopt: Config 3 Exception. Config: {'topK': 496, 'l1_ratio': 0.021653980653188964, 'alpha': 0.001011325412427658, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_base.py", line 771, in __getattr__
+    raise AttributeError(attr + " not found")
+AttributeError: CONSTRUCTOR_POSITIONAL_ARGS not found
+
+SearchBayesianSkopt: Config 4 Exception. Config: {'topK': 456, 'l1_ratio': 0.0005075078370609706, 'alpha': 0.00013616631714181274, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_base.py", line 771, in __getattr__
+    raise AttributeError(attr + " not found")
+AttributeError: CONSTRUCTOR_POSITIONAL_ARGS not found
+
+SearchBayesianSkopt: Config 5 Exception. Config: {'topK': 207, 'l1_ratio': 0.0016856641139056316, 'alpha': 0.007568546639996314, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_base.py", line 771, in __getattr__
+    raise AttributeError(attr + " not found")
+AttributeError: CONSTRUCTOR_POSITIONAL_ARGS not found
+
+SearchBayesianSkopt: Config 6 Exception. Config: {'topK': 196, 'l1_ratio': 0.0013346078453518018, 'alpha': 0.0005208432569093035, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_base.py", line 771, in __getattr__
+    raise AttributeError(attr + " not found")
+AttributeError: CONSTRUCTOR_POSITIONAL_ARGS not found
+
+SearchBayesianSkopt: Config 7 Exception. Config: {'topK': 141, 'l1_ratio': 0.0027276716953052783, 'alpha': 0.0021921833197655074, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_base.py", line 771, in __getattr__
+    raise AttributeError(attr + " not found")
+AttributeError: CONSTRUCTOR_POSITIONAL_ARGS not found
+
+SearchBayesianSkopt: Config 8 Exception. Config: {'topK': 460, 'l1_ratio': 0.000852024365058501, 'alpha': 0.00015330133449210865, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_base.py", line 771, in __getattr__
+    raise AttributeError(attr + " not found")
+AttributeError: CONSTRUCTOR_POSITIONAL_ARGS not found
+
+SearchBayesianSkopt: Config 9 Exception. Config: {'topK': 187, 'l1_ratio': 0.002694504439912087, 'alpha': 0.0004102672867487023, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_base.py", line 771, in __getattr__
+    raise AttributeError(attr + " not found")
+AttributeError: CONSTRUCTOR_POSITIONAL_ARGS not found
+
+SearchBayesianSkopt: Search interrupted. No valid config was found during the initial random initialization
+SearchBayesianSkopt: Config 0 Exception. Config: {'topK': 67, 'l1_ratio': 0.268095776179101, 'alpha': 0.006186330280769443, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3080, in get_loc
+    return self._engine.get_loc(casted_key)
+  File "pandas\_libs\index.pyx", line 70, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\index.pyx", line 101, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4554, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4562, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Recall'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 642, in _objective_function
+    current_result = -result_series[self.metric_to_optimize]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 853, in __getitem__
+    return self._get_value(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 961, in _get_value
+    loc = self.index.get_loc(label)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3082, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Recall'
+
+SearchBayesianSkopt: Config 1 Exception. Config: {'topK': 93, 'l1_ratio': 0.38807138320204404, 'alpha': 0.00032543076766428726, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3080, in get_loc
+    return self._engine.get_loc(casted_key)
+  File "pandas\_libs\index.pyx", line 70, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\index.pyx", line 101, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4554, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4562, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Recall'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 642, in _objective_function
+    current_result = -result_series[self.metric_to_optimize]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 853, in __getitem__
+    return self._get_value(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 961, in _get_value
+    loc = self.index.get_loc(label)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3082, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Recall'
+
+SearchBayesianSkopt: Config 2 Exception. Config: {'topK': 89, 'l1_ratio': 0.8136223159315998, 'alpha': 0.037789211765504996, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3080, in get_loc
+    return self._engine.get_loc(casted_key)
+  File "pandas\_libs\index.pyx", line 70, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\index.pyx", line 101, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4554, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4562, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Recall'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 642, in _objective_function
+    current_result = -result_series[self.metric_to_optimize]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 853, in __getitem__
+    return self._get_value(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 961, in _get_value
+    loc = self.index.get_loc(label)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3082, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Recall'
+
+SearchBayesianSkopt: Config 3 Exception. Config: {'topK': 353, 'l1_ratio': 0.012844016839608705, 'alpha': 0.06251840311309675, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3080, in get_loc
+    return self._engine.get_loc(casted_key)
+  File "pandas\_libs\index.pyx", line 70, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\index.pyx", line 101, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4554, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4562, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Recall'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 642, in _objective_function
+    current_result = -result_series[self.metric_to_optimize]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 853, in __getitem__
+    return self._get_value(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 961, in _get_value
+    loc = self.index.get_loc(label)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3082, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Recall'
+
+SearchBayesianSkopt: Config 4 Exception. Config: {'topK': 311, 'l1_ratio': 0.054294912339185666, 'alpha': 0.0005970078425453383, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3080, in get_loc
+    return self._engine.get_loc(casted_key)
+  File "pandas\_libs\index.pyx", line 70, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\index.pyx", line 101, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4554, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4562, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Recall'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 642, in _objective_function
+    current_result = -result_series[self.metric_to_optimize]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 853, in __getitem__
+    return self._get_value(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 961, in _get_value
+    loc = self.index.get_loc(label)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3082, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Recall'
+
+SearchBayesianSkopt: Config 5 Exception. Config: {'topK': 327, 'l1_ratio': 0.04050620820202796, 'alpha': 0.00031095077488135477, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3080, in get_loc
+    return self._engine.get_loc(casted_key)
+  File "pandas\_libs\index.pyx", line 70, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\index.pyx", line 101, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4554, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4562, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Recall'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 642, in _objective_function
+    current_result = -result_series[self.metric_to_optimize]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 853, in __getitem__
+    return self._get_value(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 961, in _get_value
+    loc = self.index.get_loc(label)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3082, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Recall'
+
+SearchBayesianSkopt: Config 6 Exception. Config: {'topK': 331, 'l1_ratio': 0.00021344290887750773, 'alpha': 0.006455230275735865, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3080, in get_loc
+    return self._engine.get_loc(casted_key)
+  File "pandas\_libs\index.pyx", line 70, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\index.pyx", line 101, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4554, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4562, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Recall'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 642, in _objective_function
+    current_result = -result_series[self.metric_to_optimize]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 853, in __getitem__
+    return self._get_value(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 961, in _get_value
+    loc = self.index.get_loc(label)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3082, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Recall'
+
+SearchBayesianSkopt: Config 7 Exception. Config: {'topK': 392, 'l1_ratio': 0.01825425799508133, 'alpha': 0.03488540580970755, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3080, in get_loc
+    return self._engine.get_loc(casted_key)
+  File "pandas\_libs\index.pyx", line 70, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\index.pyx", line 101, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4554, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4562, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Recall'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 642, in _objective_function
+    current_result = -result_series[self.metric_to_optimize]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 853, in __getitem__
+    return self._get_value(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 961, in _get_value
+    loc = self.index.get_loc(label)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3082, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Recall'
+
+SearchBayesianSkopt: Config 8 Exception. Config: {'topK': 55, 'l1_ratio': 0.02535389337224717, 'alpha': 0.03718682932511483, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3080, in get_loc
+    return self._engine.get_loc(casted_key)
+  File "pandas\_libs\index.pyx", line 70, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\index.pyx", line 101, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4554, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4562, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Recall'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 642, in _objective_function
+    current_result = -result_series[self.metric_to_optimize]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 853, in __getitem__
+    return self._get_value(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 961, in _get_value
+    loc = self.index.get_loc(label)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3082, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Recall'
+
+SearchBayesianSkopt: Config 9 Exception. Config: {'topK': 222, 'l1_ratio': 0.004454747848312623, 'alpha': 0.00033552097178461747, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3080, in get_loc
+    return self._engine.get_loc(casted_key)
+  File "pandas\_libs\index.pyx", line 70, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\index.pyx", line 101, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4554, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4562, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Recall'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 642, in _objective_function
+    current_result = -result_series[self.metric_to_optimize]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 853, in __getitem__
+    return self._get_value(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 961, in _get_value
+    loc = self.index.get_loc(label)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3082, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Recall'
+
+SearchBayesianSkopt: Search interrupted due to ValueError. The evaluated configurations may have had all the same value.
+SearchBayesianSkopt: Search complete. Best config is None: None
+SearchBayesianSkopt: Config 0 Exception. Config: {'topK': 499, 'l1_ratio': 0.0005044009491092351, 'alpha': 0.036823795018309326, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3080, in get_loc
+    return self._engine.get_loc(casted_key)
+  File "pandas\_libs\index.pyx", line 70, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\index.pyx", line 101, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4554, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4562, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Recall'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 642, in _objective_function
+    current_result = -result_series[self.metric_to_optimize]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 853, in __getitem__
+    return self._get_value(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 961, in _get_value
+    loc = self.index.get_loc(label)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3082, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Recall'
+
+SearchBayesianSkopt: Config 1 Exception. Config: {'topK': 310, 'l1_ratio': 0.006920112055846047, 'alpha': 0.0009671097791526299, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3080, in get_loc
+    return self._engine.get_loc(casted_key)
+  File "pandas\_libs\index.pyx", line 70, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\index.pyx", line 101, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4554, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4562, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Recall'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 642, in _objective_function
+    current_result = -result_series[self.metric_to_optimize]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 853, in __getitem__
+    return self._get_value(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 961, in _get_value
+    loc = self.index.get_loc(label)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3082, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Recall'
+
+SearchBayesianSkopt: Config 2 Exception. Config: {'topK': 274, 'l1_ratio': 0.0049894218508518325, 'alpha': 0.0006245626866307602, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3080, in get_loc
+    return self._engine.get_loc(casted_key)
+  File "pandas\_libs\index.pyx", line 70, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\index.pyx", line 101, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4554, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4562, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Recall'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 642, in _objective_function
+    current_result = -result_series[self.metric_to_optimize]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 853, in __getitem__
+    return self._get_value(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 961, in _get_value
+    loc = self.index.get_loc(label)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3082, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Recall'
+
+SearchBayesianSkopt: Config 3 Exception. Config: {'topK': 132, 'l1_ratio': 0.001946838170518111, 'alpha': 0.001106525372285841, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3080, in get_loc
+    return self._engine.get_loc(casted_key)
+  File "pandas\_libs\index.pyx", line 70, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\index.pyx", line 101, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4554, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4562, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Recall'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 642, in _objective_function
+    current_result = -result_series[self.metric_to_optimize]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 853, in __getitem__
+    return self._get_value(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 961, in _get_value
+    loc = self.index.get_loc(label)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3082, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Recall'
+
+SearchBayesianSkopt: Config 4 Exception. Config: {'topK': 74, 'l1_ratio': 0.0019751460565367506, 'alpha': 0.9761404495129593, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3080, in get_loc
+    return self._engine.get_loc(casted_key)
+  File "pandas\_libs\index.pyx", line 70, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\index.pyx", line 101, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4554, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4562, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Recall'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 642, in _objective_function
+    current_result = -result_series[self.metric_to_optimize]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 853, in __getitem__
+    return self._get_value(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 961, in _get_value
+    loc = self.index.get_loc(label)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3082, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Recall'
+
+SearchBayesianSkopt: Config 5 Exception. Config: {'topK': 198, 'l1_ratio': 0.0006198461710190833, 'alpha': 0.18091736429245356, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3080, in get_loc
+    return self._engine.get_loc(casted_key)
+  File "pandas\_libs\index.pyx", line 70, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\index.pyx", line 101, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4554, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4562, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Recall'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 642, in _objective_function
+    current_result = -result_series[self.metric_to_optimize]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 853, in __getitem__
+    return self._get_value(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 961, in _get_value
+    loc = self.index.get_loc(label)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3082, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Recall'
+
+SearchBayesianSkopt: Config 6 Exception. Config: {'topK': 252, 'l1_ratio': 0.00647783056413496, 'alpha': 0.00868489719769666, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3080, in get_loc
+    return self._engine.get_loc(casted_key)
+  File "pandas\_libs\index.pyx", line 70, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\index.pyx", line 101, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4554, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4562, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Recall'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 642, in _objective_function
+    current_result = -result_series[self.metric_to_optimize]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 853, in __getitem__
+    return self._get_value(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 961, in _get_value
+    loc = self.index.get_loc(label)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3082, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Recall'
+
+SearchBayesianSkopt: Config 7 Exception. Config: {'topK': 299, 'l1_ratio': 0.9278260040686339, 'alpha': 0.051759802746019934, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3080, in get_loc
+    return self._engine.get_loc(casted_key)
+  File "pandas\_libs\index.pyx", line 70, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\index.pyx", line 101, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4554, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas\_libs\hashtable_class_helper.pxi", line 4562, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Recall'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 642, in _objective_function
+    current_result = -result_series[self.metric_to_optimize]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 853, in __getitem__
+    return self._get_value(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 961, in _get_value
+    loc = self.index.get_loc(label)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3082, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Recall'
+
+SearchBayesianSkopt: Config 0 Exception. Config: {'topK': 214, 'l1_ratio': 0.0013114850004670544, 'alpha': 0.04885606184090401, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Recall'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 636, in _objective_function
+    current_result = -result_series[self.metric_to_optimize]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 1133, in __getitem__
+    return self._get_value(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 1249, in _get_value
+    loc = self.index.get_loc(label)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Recall'
+
+SearchBayesianSkopt: Config 1 Exception. Config: {'topK': 102, 'l1_ratio': 0.0024760698163232976, 'alpha': 0.00030344530317497813, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Recall'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 636, in _objective_function
+    current_result = -result_series[self.metric_to_optimize]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 1133, in __getitem__
+    return self._get_value(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 1249, in _get_value
+    loc = self.index.get_loc(label)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Recall'
+
+SearchBayesianSkopt: Config 2 Exception. Config: {'topK': 340, 'l1_ratio': 0.00022701529783762247, 'alpha': 0.00040681066022202187, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Recall'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 636, in _objective_function
+    current_result = -result_series[self.metric_to_optimize]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 1133, in __getitem__
+    return self._get_value(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 1249, in _get_value
+    loc = self.index.get_loc(label)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Recall'
+
+SearchBayesianSkopt: Config 3 Exception. Config: {'topK': 256, 'l1_ratio': 0.016492087050465277, 'alpha': 0.0002292555041867136, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Recall'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 636, in _objective_function
+    current_result = -result_series[self.metric_to_optimize]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 1133, in __getitem__
+    return self._get_value(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 1249, in _get_value
+    loc = self.index.get_loc(label)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Recall'
+
+SearchBayesianSkopt: Config 0 Exception. Config: {'topK': 2738, 'l1_ratio': 0.0285800418421333, 'alpha': 0.000953763734695705, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Recall'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 636, in _objective_function
+    current_result = -result_series[self.metric_to_optimize]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 1133, in __getitem__
+    return self._get_value(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 1249, in _get_value
+    loc = self.index.get_loc(label)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Recall'
+
+SearchBayesianSkopt: Config 1 Exception. Config: {'topK': 2438, 'l1_ratio': 0.6454594792541551, 'alpha': 0.0013399248545557312, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Recall'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 636, in _objective_function
+    current_result = -result_series[self.metric_to_optimize]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 1133, in __getitem__
+    return self._get_value(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 1249, in _get_value
+    loc = self.index.get_loc(label)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Recall'
+
+SearchBayesianSkopt: Config 2 Exception. Config: {'topK': 2071, 'l1_ratio': 7.401997336287517e-05, 'alpha': 0.09615740119117862, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Recall'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 636, in _objective_function
+    current_result = -result_series[self.metric_to_optimize]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 1133, in __getitem__
+    return self._get_value(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 1249, in _get_value
+    loc = self.index.get_loc(label)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Recall'
+
+SearchBayesianSkopt: Config 3 Exception. Config: {'topK': 852, 'l1_ratio': 0.00031549420340158153, 'alpha': 0.45883964045295356, 'positive_only': True} - Exception: Traceback (most recent call last):
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Recall'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 636, in _objective_function
+    current_result = -result_series[self.metric_to_optimize]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 1133, in __getitem__
+    return self._get_value(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\series.py", line 1249, in _get_value
+    loc = self.index.get_loc(label)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\pandas\core\indexes\base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Recall'
+
+SearchBayesianSkopt: New best config found. Config 0: {'topK': 1103, 'l1_ratio': 0.0006218336528568557, 'alpha': 0.0004649945102977032, 'positive_only': True} - results: PRECISION: 0.2214400, PRECISION_RECALL_MIN_DEN: 0.3387544, RECALL: 0.2880090, MAP: 0.1039597, MAP_MIN_DEN: 0.1547085, MRR: 0.5442929, NDCG: 0.3206202, F1: 0.2503753, HIT_RATE: 0.9664000, ARHR_ALL_HITS: 1.0026456, NOVELTY: 0.0291821, AVERAGE_POPULARITY: 0.2951262, DIVERSITY_MEAN_INTER_LIST: 0.9412269, DIVERSITY_HERFINDAHL: 0.9970519, COVERAGE_ITEM: 0.4334912, COVERAGE_ITEM_HIT: 0.2376238, ITEMS_IN_GT: 0.9991390, COVERAGE_USER: 1.0000000, COVERAGE_USER_HIT: 0.9664000, USERS_IN_GT: 1.0000000, DIVERSITY_GINI: 0.0937001, SHANNON_ENTROPY: 9.5757122, RATIO_DIVERSITY_HERFINDAHL: 0.9978244, RATIO_DIVERSITY_GINI: 0.3466441, RATIO_SHANNON_ENTROPY: 0.8541416, RATIO_AVERAGE_POPULARITY: 1.3962282, RATIO_NOVELTY: 0.2019010, 
+SearchBayesianSkopt: New best config found. Config 1: {'topK': 1113, 'l1_ratio': 0.0001421565376061303, 'alpha': 0.0010981731240760728, 'positive_only': True} - results: PRECISION: 0.2222700, PRECISION_RECALL_MIN_DEN: 0.3408506, RECALL: 0.2900824, MAP: 0.1043296, MAP_MIN_DEN: 0.1554652, MRR: 0.5445060, NDCG: 0.3218584, F1: 0.2516885, HIT_RATE: 0.9680000, ARHR_ALL_HITS: 1.0047193, NOVELTY: 0.0290487, AVERAGE_POPULARITY: 0.2992099, DIVERSITY_MEAN_INTER_LIST: 0.9393152, DIVERSITY_HERFINDAHL: 0.9969564, COVERAGE_ITEM: 0.3958961, COVERAGE_ITEM_HIT: 0.2288707, ITEMS_IN_GT: 0.9991390, COVERAGE_USER: 1.0000000, COVERAGE_USER_HIT: 0.9680000, USERS_IN_GT: 1.0000000, DIVERSITY_GINI: 0.0881790, SHANNON_ENTROPY: 9.5026855, RATIO_DIVERSITY_HERFINDAHL: 0.9977287, RATIO_DIVERSITY_GINI: 0.3262188, RATIO_SHANNON_ENTROPY: 0.8476277, RATIO_AVERAGE_POPULARITY: 1.4155477, RATIO_NOVELTY: 0.2009779, 
+SearchBayesianSkopt: Config 2 is suboptimal. Config: {'topK': 782, 'l1_ratio': 5.602342068895332e-05, 'alpha': 0.0008537681934927478, 'positive_only': True} - results: PRECISION: 0.2220700, PRECISION_RECALL_MIN_DEN: 0.3403030, RECALL: 0.2895325, MAP: 0.1042452, MAP_MIN_DEN: 0.1552991, MRR: 0.5443842, NDCG: 0.3215645, F1: 0.2513533, HIT_RATE: 0.9678000, ARHR_ALL_HITS: 1.0041606, NOVELTY: 0.0290916, AVERAGE_POPULARITY: 0.2978647, DIVERSITY_MEAN_INTER_LIST: 0.9399419, DIVERSITY_HERFINDAHL: 0.9969877, COVERAGE_ITEM: 0.4070885, COVERAGE_ITEM_HIT: 0.2326015, ITEMS_IN_GT: 0.9991390, COVERAGE_USER: 1.0000000, COVERAGE_USER_HIT: 0.9678000, USERS_IN_GT: 1.0000000, DIVERSITY_GINI: 0.0898932, SHANNON_ENTROPY: 9.5262508, RATIO_DIVERSITY_HERFINDAHL: 0.9977601, RATIO_DIVERSITY_GINI: 0.3325606, RATIO_SHANNON_ENTROPY: 0.8497297, RATIO_AVERAGE_POPULARITY: 1.4091835, RATIO_NOVELTY: 0.2012751, 
+SearchBayesianSkopt: Config 3 is suboptimal. Config: {'topK': 732, 'l1_ratio': 0.0038691028996167597, 'alpha': 0.000285173609927432, 'positive_only': True} - results: PRECISION: 0.2212200, PRECISION_RECALL_MIN_DEN: 0.3382932, RECALL: 0.2875686, MAP: 0.1038811, MAP_MIN_DEN: 0.1544611, MRR: 0.5441685, NDCG: 0.3202474, F1: 0.2500682, HIT_RATE: 0.9666000, ARHR_ALL_HITS: 1.0021473, NOVELTY: 0.0292305, AVERAGE_POPULARITY: 0.2937722, DIVERSITY_MEAN_INTER_LIST: 0.9418578, DIVERSITY_HERFINDAHL: 0.9970835, COVERAGE_ITEM: 0.4475535, COVERAGE_ITEM_HIT: 0.2400631, ITEMS_IN_GT: 0.9991390, COVERAGE_USER: 1.0000000, COVERAGE_USER_HIT: 0.9666000, USERS_IN_GT: 1.0000000, DIVERSITY_GINI: 0.0958276, SHANNON_ENTROPY: 9.6014957, RATIO_DIVERSITY_HERFINDAHL: 0.9978560, RATIO_DIVERSITY_GINI: 0.3545149, RATIO_SHANNON_ENTROPY: 0.8564414, RATIO_AVERAGE_POPULARITY: 1.3898220, RATIO_NOVELTY: 0.2022358, 
+SearchBayesianSkopt: Config 4 is suboptimal. Config: {'topK': 368, 'l1_ratio': 2.5270247394687906e-05, 'alpha': 0.0009541829661110273, 'positive_only': True} - results: PRECISION: 0.2219400, PRECISION_RECALL_MIN_DEN: 0.3401629, RECALL: 0.2894579, MAP: 0.1041054, MAP_MIN_DEN: 0.1551578, MRR: 0.5430843, NDCG: 0.3212946, F1: 0.2512419, HIT_RATE: 0.9676000, ARHR_ALL_HITS: 1.0025832, NOVELTY: 0.0290913, AVERAGE_POPULARITY: 0.2976518, DIVERSITY_MEAN_INTER_LIST: 0.9399390, DIVERSITY_HERFINDAHL: 0.9969875, COVERAGE_ITEM: 0.4045057, COVERAGE_ITEM_HIT: 0.2308796, ITEMS_IN_GT: 0.9991390, COVERAGE_USER: 1.0000000, COVERAGE_USER_HIT: 0.9676000, USERS_IN_GT: 1.0000000, DIVERSITY_GINI: 0.0895335, SHANNON_ENTROPY: 9.5226440, RATIO_DIVERSITY_HERFINDAHL: 0.9977600, RATIO_DIVERSITY_GINI: 0.3312301, RATIO_SHANNON_ENTROPY: 0.8494080, RATIO_AVERAGE_POPULARITY: 1.4081765, RATIO_NOVELTY: 0.2012732, 
+SearchBayesianSkopt: Config 5 is suboptimal. Config: {'topK': 750, 'l1_ratio': 0.00014315494674407294, 'alpha': 0.0001344151332205202, 'positive_only': True} - results: PRECISION: 0.2208900, PRECISION_RECALL_MIN_DEN: 0.3376992, RECALL: 0.2869393, MAP: 0.1036662, MAP_MIN_DEN: 0.1540444, MRR: 0.5429699, NDCG: 0.3196062, F1: 0.2496194, HIT_RATE: 0.9662000, ARHR_ALL_HITS: 1.0000718, NOVELTY: 0.0292865, AVERAGE_POPULARITY: 0.2921860, DIVERSITY_MEAN_INTER_LIST: 0.9425910, DIVERSITY_HERFINDAHL: 0.9971201, COVERAGE_ITEM: 0.4637681, COVERAGE_ITEM_HIT: 0.2426460, ITEMS_IN_GT: 0.9991390, COVERAGE_USER: 1.0000000, COVERAGE_USER_HIT: 0.9662000, USERS_IN_GT: 1.0000000, DIVERSITY_GINI: 0.0983507, SHANNON_ENTROPY: 9.6317539, RATIO_DIVERSITY_HERFINDAHL: 0.9978926, RATIO_DIVERSITY_GINI: 0.3638492, RATIO_SHANNON_ENTROPY: 0.8591404, RATIO_AVERAGE_POPULARITY: 1.3823181, RATIO_NOVELTY: 0.2026235, 
+SearchBayesianSkopt: New best config found. Config 6: {'topK': 560, 'l1_ratio': 3.409935986195405e-05, 'alpha': 0.005874765738683425, 'positive_only': True} - results: PRECISION: 0.2217200, PRECISION_RECALL_MIN_DEN: 0.3414551, RECALL: 0.2910106, MAP: 0.1035424, MAP_MIN_DEN: 0.1552988, MRR: 0.5432248, NDCG: 0.3216664, F1: 0.2516833, HIT_RATE: 0.9698000, ARHR_ALL_HITS: 0.9999430, NOVELTY: 0.0286167, AVERAGE_POPULARITY: 0.3147950, DIVERSITY_MEAN_INTER_LIST: 0.9318541, DIVERSITY_HERFINDAHL: 0.9965834, COVERAGE_ITEM: 0.3178361, COVERAGE_ITEM_HIT: 0.2040465, ITEMS_IN_GT: 0.9991390, COVERAGE_USER: 1.0000000, COVERAGE_USER_HIT: 0.9698000, USERS_IN_GT: 1.0000000, DIVERSITY_GINI: 0.0727286, SHANNON_ENTROPY: 9.2575531, RATIO_DIVERSITY_HERFINDAHL: 0.9973555, RATIO_DIVERSITY_GINI: 0.2690600, RATIO_SHANNON_ENTROPY: 0.8257622, RATIO_AVERAGE_POPULARITY: 1.4892802, RATIO_NOVELTY: 0.1979892, 
+SearchBayesianSkopt: Config 7 is suboptimal. Config: {'topK': 319, 'l1_ratio': 0.001370862251176182, 'alpha': 0.0006862868782353613, 'positive_only': True} - results: PRECISION: 0.2214000, PRECISION_RECALL_MIN_DEN: 0.3391428, RECALL: 0.2885485, MAP: 0.1039248, MAP_MIN_DEN: 0.1548249, MRR: 0.5439796, NDCG: 0.3207583, F1: 0.2505533, HIT_RATE: 0.9672000, ARHR_ALL_HITS: 1.0024897, NOVELTY: 0.0291771, AVERAGE_POPULARITY: 0.2942847, DIVERSITY_MEAN_INTER_LIST: 0.9414266, DIVERSITY_HERFINDAHL: 0.9970619, COVERAGE_ITEM: 0.4188549, COVERAGE_ITEM_HIT: 0.2348974, ITEMS_IN_GT: 0.9991390, COVERAGE_USER: 1.0000000, COVERAGE_USER_HIT: 0.9672000, USERS_IN_GT: 1.0000000, DIVERSITY_GINI: 0.0924241, SHANNON_ENTROPY: 9.5653219, RATIO_DIVERSITY_HERFINDAHL: 0.9978344, RATIO_DIVERSITY_GINI: 0.3419238, RATIO_SHANNON_ENTROPY: 0.8532148, RATIO_AVERAGE_POPULARITY: 1.3922469, RATIO_NOVELTY: 0.2018664, 
+SearchBayesianSkopt: Config 8 is suboptimal. Config: {'topK': 407, 'l1_ratio': 1.173404019800329e-05, 'alpha': 0.0014494796778618695, 'positive_only': True} - results: PRECISION: 0.2223400, PRECISION_RECALL_MIN_DEN: 0.3409231, RECALL: 0.2901622, MAP: 0.1043477, MAP_MIN_DEN: 0.1556612, MRR: 0.5454796, NDCG: 0.3221195, F1: 0.2517635, HIT_RATE: 0.9676000, ARHR_ALL_HITS: 1.0054055, NOVELTY: 0.0290060, AVERAGE_POPULARITY: 0.3004389, DIVERSITY_MEAN_INTER_LIST: 0.9387181, DIVERSITY_HERFINDAHL: 0.9969265, COVERAGE_ITEM: 0.3849907, COVERAGE_ITEM_HIT: 0.2260009, ITEMS_IN_GT: 0.9991390, COVERAGE_USER: 1.0000000, COVERAGE_USER_HIT: 0.9676000, USERS_IN_GT: 1.0000000, DIVERSITY_GINI: 0.0863824, SHANNON_ENTROPY: 9.4780855, RATIO_DIVERSITY_HERFINDAHL: 0.9976989, RATIO_DIVERSITY_GINI: 0.3195724, RATIO_SHANNON_ENTROPY: 0.8454334, RATIO_AVERAGE_POPULARITY: 1.4213620, RATIO_NOVELTY: 0.2006830, 
+SearchBayesianSkopt: Config 9 is suboptimal. Config: {'topK': 1131, 'l1_ratio': 6.4987140545042e-05, 'alpha': 0.0005835521518770275, 'positive_only': True} - results: PRECISION: 0.2215400, PRECISION_RECALL_MIN_DEN: 0.3390947, RECALL: 0.2883518, MAP: 0.1040583, MAP_MIN_DEN: 0.1549190, MRR: 0.5443812, NDCG: 0.3208771, F1: 0.2505687, HIT_RATE: 0.9668000, ARHR_ALL_HITS: 1.0032298, NOVELTY: 0.0291520, AVERAGE_POPULARITY: 0.2959920, DIVERSITY_MEAN_INTER_LIST: 0.9408476, DIVERSITY_HERFINDAHL: 0.9970330, COVERAGE_ITEM: 0.4231597, COVERAGE_ITEM_HIT: 0.2364758, ITEMS_IN_GT: 0.9991390, COVERAGE_USER: 1.0000000, COVERAGE_USER_HIT: 0.9668000, USERS_IN_GT: 1.0000000, DIVERSITY_GINI: 0.0924103, SHANNON_ENTROPY: 9.5595741, RATIO_DIVERSITY_HERFINDAHL: 0.9978054, RATIO_DIVERSITY_GINI: 0.3418725, RATIO_SHANNON_ENTROPY: 0.8527021, RATIO_AVERAGE_POPULARITY: 1.4003241, RATIO_NOVELTY: 0.2016925, 
+SearchBayesianSkopt: Config 10 is suboptimal. Config: {'topK': 683, 'l1_ratio': 1.2583603280201022e-05, 'alpha': 0.0987186259226431, 'positive_only': True} - results: PRECISION: 0.2045700, PRECISION_RECALL_MIN_DEN: 0.3198001, RECALL: 0.2729970, MAP: 0.0920706, MAP_MIN_DEN: 0.1395926, MRR: 0.5202768, NDCG: 0.2993290, F1: 0.2338813, HIT_RATE: 0.9674000, ARHR_ALL_HITS: 0.9297597, NOVELTY: 0.0271116, AVERAGE_POPULARITY: 0.3949933, DIVERSITY_MEAN_INTER_LIST: 0.8781471, DIVERSITY_HERFINDAHL: 0.9938986, COVERAGE_ITEM: 0.1796527, COVERAGE_ITEM_HIT: 0.1255560, ITEMS_IN_GT: 0.9991390, COVERAGE_USER: 1.0000000, COVERAGE_USER_HIT: 0.9674000, USERS_IN_GT: 1.0000000, DIVERSITY_GINI: 0.0353232, SHANNON_ENTROPY: 8.2585201, RATIO_DIVERSITY_HERFINDAHL: 0.9946686, RATIO_DIVERSITY_GINI: 0.1306786, RATIO_SHANNON_ENTROPY: 0.7366497, RATIO_AVERAGE_POPULARITY: 1.8686945, RATIO_NOVELTY: 0.1875759, 
+SearchBayesianSkopt: Config 11 is suboptimal. Config: {'topK': 1198, 'l1_ratio': 0.007750163339487512, 'alpha': 0.015855340360225526, 'positive_only': True} - results: PRECISION: 0.2188000, PRECISION_RECALL_MIN_DEN: 0.3385629, RECALL: 0.2887393, MAP: 0.1017174, MAP_MIN_DEN: 0.1534014, MRR: 0.5398207, NDCG: 0.3187664, F1: 0.2489508, HIT_RATE: 0.9702000, ARHR_ALL_HITS: 0.9899552, NOVELTY: 0.0282104, AVERAGE_POPULARITY: 0.3326076, DIVERSITY_MEAN_INTER_LIST: 0.9223170, DIVERSITY_HERFINDAHL: 0.9961066, COVERAGE_ITEM: 0.2670397, COVERAGE_ITEM_HIT: 0.1812312, ITEMS_IN_GT: 0.9991390, COVERAGE_USER: 1.0000000, COVERAGE_USER_HIT: 0.9702000, USERS_IN_GT: 1.0000000, DIVERSITY_GINI: 0.0604631, SHANNON_ENTROPY: 9.0106907, RATIO_DIVERSITY_HERFINDAHL: 0.9968784, RATIO_DIVERSITY_GINI: 0.2236838, RATIO_SHANNON_ENTROPY: 0.8037424, RATIO_AVERAGE_POPULARITY: 1.5735504, RATIO_NOVELTY: 0.1951779, 
+SearchBayesianSkopt: Config 12 is suboptimal. Config: {'topK': 301, 'l1_ratio': 0.009250681980866553, 'alpha': 0.0188348976403422, 'positive_only': True} - results: PRECISION: 0.2176200, PRECISION_RECALL_MIN_DEN: 0.3371296, RECALL: 0.2875427, MAP: 0.1011119, MAP_MIN_DEN: 0.1526245, MRR: 0.5392083, NDCG: 0.3175504, F1: 0.2477421, HIT_RATE: 0.9700000, ARHR_ALL_HITS: 0.9868607, NOVELTY: 0.0281242, AVERAGE_POPULARITY: 0.3367236, DIVERSITY_MEAN_INTER_LIST: 0.9199558, DIVERSITY_HERFINDAHL: 0.9959886, COVERAGE_ITEM: 0.2552734, COVERAGE_ITEM_HIT: 0.1750610, ITEMS_IN_GT: 0.9991390, COVERAGE_USER: 1.0000000, COVERAGE_USER_HIT: 0.9700000, USERS_IN_GT: 1.0000000, DIVERSITY_GINI: 0.0580667, SHANNON_ENTROPY: 8.9558811, RATIO_DIVERSITY_HERFINDAHL: 0.9967602, RATIO_DIVERSITY_GINI: 0.2148184, RATIO_SHANNON_ENTROPY: 0.7988534, RATIO_AVERAGE_POPULARITY: 1.5930233, RATIO_NOVELTY: 0.1945820, 
+SearchBayesianSkopt: Config 13 is suboptimal. Config: {'topK': 1200, 'l1_ratio': 0.01, 'alpha': 0.003123701447272481, 'positive_only': True} - results: PRECISION: 0.2223500, PRECISION_RECALL_MIN_DEN: 0.3416340, RECALL: 0.2909258, MAP: 0.1042769, MAP_MIN_DEN: 0.1559658, MRR: 0.5450161, NDCG: 0.3225144, F1: 0.2520569, HIT_RATE: 0.9690000, ARHR_ALL_HITS: 1.0049602, NOVELTY: 0.0288262, AVERAGE_POPULARITY: 0.3065955, DIVERSITY_MEAN_INTER_LIST: 0.9359110, DIVERSITY_HERFINDAHL: 0.9967862, COVERAGE_ITEM: 0.3496915, COVERAGE_ITEM_HIT: 0.2150954, ITEMS_IN_GT: 0.9991390, COVERAGE_USER: 1.0000000, COVERAGE_USER_HIT: 0.9690000, USERS_IN_GT: 1.0000000, DIVERSITY_GINI: 0.0798191, SHANNON_ENTROPY: 9.3791389, RATIO_DIVERSITY_HERFINDAHL: 0.9975584, RATIO_DIVERSITY_GINI: 0.2952912, RATIO_SHANNON_ENTROPY: 0.8366075, RATIO_AVERAGE_POPULARITY: 1.4504888, RATIO_NOVELTY: 0.1994389, 

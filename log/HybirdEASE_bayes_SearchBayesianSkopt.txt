@@ -1,0 +1,138 @@
+SearchBayesianSkopt: Config 0 Exception. Config: {'l2': 0.0012441035562783377} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 1 Exception. Config: {'l2': 0.01569854428796467} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 2 Exception. Config: {'l2': 0.027933247958138455} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 3 Exception. Config: {'l2': 0.006616676404099401} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 4 Exception. Config: {'l2': 1.6542004716884615} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Search interrupted. No valid config was found during the initial random initialization
+SearchBayesianSkopt: Config 0 Exception. Config: {'l2': 0.034286319181630165} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 1 Exception. Config: {'l2': 6.094924983381119} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 2 Exception. Config: {'l2': 0.09417496538757114} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 3 Exception. Config: {'l2': 0.015159207969850244} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 4 Exception. Config: {'l2': 0.16007646515042787} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 340, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Search interrupted. No valid config was found during the initial random initialization
+SearchBayesianSkopt: Config 0 Exception. Config: {'l2': 0.007542136826380076} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 345, in _fit_model
+    *self.recommender_input_args.FIT_POSITIONAL_ARGS,
+AttributeError: 'RecommenderInputArgs' object has no attribute 'FIT_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 1 Exception. Config: {'l2': 2.991509416817077} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 345, in _fit_model
+    *self.recommender_input_args.FIT_POSITIONAL_ARGS,
+AttributeError: 'RecommenderInputArgs' object has no attribute 'FIT_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 2 Exception. Config: {'l2': 0.015498629483196618} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 345, in _fit_model
+    *self.recommender_input_args.FIT_POSITIONAL_ARGS,
+AttributeError: 'RecommenderInputArgs' object has no attribute 'FIT_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 3 Exception. Config: {'l2': 0.053689760907216055} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 345, in _fit_model
+    *self.recommender_input_args.FIT_POSITIONAL_ARGS,
+AttributeError: 'RecommenderInputArgs' object has no attribute 'FIT_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 4 Exception. Config: {'l2': 0.03879809986360386} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 380, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 345, in _fit_model
+    *self.recommender_input_args.FIT_POSITIONAL_ARGS,
+AttributeError: 'RecommenderInputArgs' object has no attribute 'FIT_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Search interrupted. No valid config was found during the initial random initialization

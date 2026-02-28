@@ -1,0 +1,11 @@
+2026-01-06 01:46:47,631 [INFO] ===== Step 1: Data Analysis =====
+2026-01-06 01:46:49,569 [INFO] Statistics: 27095 Users, 6969 Items, 3043058 Interactions
+2026-01-06 01:46:49,596 [INFO] User Activity: Median=71.0, Mean=112.31
+2026-01-06 01:46:49,620 [INFO] Applied 0.7 weight to 2697 users (> 244.0 interactions)
+2026-01-06 01:46:49,634 [INFO] ===== Step 2: User-based 80/20 Split =====
+2026-01-06 01:47:28,355 [INFO] ===== Step 3: Bayesian Search for Best Alpha/Beta =====
+2026-01-06 02:31:22,227 [INFO] --------------------------------------------------
+2026-01-06 02:31:22,252 [INFO] BEST PARAMETERS FOUND: {'topK': 31, 'alpha': 1.317412306442173, 'beta': 0.38450985919073455, 'normalize_similarity': True}
+2026-01-06 02:31:22,258 [INFO] --------------------------------------------------
+2026-01-06 02:31:22,263 [INFO] ===== Step 4: Full Training & Submission =====
+2026-01-06 02:32:42,610 [INFO] Submission saved to: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\data/submission_RP3beta_opt_0106_0146.csv

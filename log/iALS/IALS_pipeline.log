@@ -1,0 +1,15 @@
+2026-01-06 20:04:25,408 - INFO - Logging directed to: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\iALS\IALS_pipeline.log
+2026-01-06 20:04:25,409 - INFO - ===== 1. Data Loading =====
+2026-01-06 20:04:25,777 - INFO - Train data loaded successfully, shape=(3043058, 2)
+2026-01-06 20:04:25,782 - INFO - Target users data loaded successfully, shape=(27095, 1)
+2026-01-06 20:04:25,793 - INFO - Number of Users: 27095, Number of Items: 6969
+2026-01-06 20:04:25,793 - INFO - ===== 2. Building Sparse Matrix URM_all =====
+2026-01-06 20:04:25,863 - INFO - URM_all constructed, nnz=3043058
+2026-01-06 20:04:25,863 - INFO - ===== 3. Splitting Train/Validation Sets =====
+2026-01-06 20:04:47,341 - INFO - Split complete: URM_train nnz=2423635, URM_val nnz=619423
+2026-01-06 20:04:47,341 - INFO - ===== 4. Setting Up Evaluator =====
+2026-01-06 20:04:47,344 - INFO - Total users with interactions in validation set: 27095
+2026-01-06 20:04:47,346 - INFO - Randomly sampling 5000 users for evaluation
+2026-01-06 20:04:47,385 - INFO - Using EvaluatorHoldout for validation
+2026-01-06 20:04:47,385 - INFO - ===== 5. Bayesian Hyperparameter Search =====
+2026-01-06 20:04:47,389 - INFO - Starting Bayesian Search...

@@ -1,0 +1,48 @@
+2025-12-28 20:11:52,710 - INFO - ===== 1. Loading data with analysis =====
+2025-12-28 20:11:53,053 - INFO - Training data loaded successfully, shape=(3043058, 2)
+2025-12-28 20:11:53,057 - INFO - Target users data loaded successfully, shape=(27095, 1)
+2025-12-28 20:11:53,199 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-28 20:11:53,199 - INFO - Total interactions: 3043058
+2025-12-28 20:11:53,199 - INFO - User statistics: {'min': np.int64(14), 'max': np.int64(5285), 'mean': np.float64(112.31068462816017), 'median': np.float64(71.0), 'std': np.float64(127.72966896758382)}
+2025-12-28 20:11:53,199 - INFO - Item statistics: {'min': np.int64(10), 'max': np.int64(13299), 'mean': np.float64(436.6563351987373), 'median': np.float64(99.0), 'std': np.float64(914.9189103430273)}
+2025-12-28 20:11:53,199 - INFO - Sparsity: 98.3884%
+2025-12-28 20:11:53,199 - INFO - ===== 2. Applying user activity weighting =====
+2025-12-28 20:11:53,327 - INFO - URM_all built with user weighting, non-zero elements=3043058
+2025-12-28 20:11:53,327 - INFO - ===== 3. Calculating item popularity penalty =====
+2025-12-28 20:11:53,335 - INFO - ===== 4. Splitting train/validation sets with penalty =====
+2025-12-28 20:12:19,164 - INFO - Train/validation split completed, train=2423635, validation=619423
+2025-12-28 20:12:19,165 - INFO - ===== 5. Setting up evaluator with stratified sampling =====
+2025-12-28 20:12:19,201 - INFO - Stratified sampled 2000 users for evaluation
+2025-12-28 20:12:19,284 - INFO - Using stratified evaluator for validation set evaluation
+2025-12-28 20:12:19,284 - INFO - ===== 6. Enhanced Bayesian search with focused parameter space =====
+2025-12-28 20:12:19,294 - INFO - Starting enhanced Bayesian search...
+2025-12-28 20:18:56,890 - INFO - Bayesian search completed, best parameters: {'topK': 250, 'alpha': 0.8, 'normalize_similarity': True}
+2025-12-28 20:18:56,890 - INFO - Best Recall@20: 0.135681
+2025-12-28 20:18:56,891 - INFO - ===== 7. Full training with best parameters =====
+2025-12-28 20:19:05,791 - INFO - Full training completed
+2025-12-28 20:19:05,793 - INFO - ===== 8. Generating submission CSV with post-processing, path: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\data\output_data\P3alpha_Enhanced_topK_250_alpha_0.80_20251228_201905.csv =====
+2025-12-28 20:19:55,112 - INFO - P3alpha_Enhanced_topK_250_alpha_0.80_20251228_201905.csv generated successfully!
+2025-12-28 20:55:11,259 - INFO - ===== 1. Loading data with analysis =====
+2025-12-28 20:55:11,558 - INFO - Training data loaded successfully, shape=(3043058, 2)
+2025-12-28 20:55:11,561 - INFO - Target users data loaded successfully, shape=(27095, 1)
+2025-12-28 20:55:11,678 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-28 20:55:11,678 - INFO - Total interactions: 3043058
+2025-12-28 20:55:11,678 - INFO - User statistics: {'min': np.int64(14), 'max': np.int64(5285), 'mean': np.float64(112.31068462816017), 'median': np.float64(71.0), 'std': np.float64(127.72966896758382)}
+2025-12-28 20:55:11,678 - INFO - Item statistics: {'min': np.int64(10), 'max': np.int64(13299), 'mean': np.float64(436.6563351987373), 'median': np.float64(99.0), 'std': np.float64(914.9189103430273)}
+2025-12-28 20:55:11,678 - INFO - Sparsity: 98.3884%
+2025-12-28 20:55:11,678 - INFO - ===== 2. Applying user activity weighting =====
+2025-12-28 20:55:11,789 - INFO - URM_all built with user weighting, non-zero elements=3043058
+2025-12-28 20:55:11,789 - INFO - ===== 3. Calculating item popularity penalty =====
+2025-12-28 20:55:11,794 - INFO - ===== 4. Splitting train/validation sets with penalty =====
+2025-12-28 20:55:22,052 - INFO - Train/validation split completed, train=2423635, validation=619423
+2025-12-28 20:55:22,053 - INFO - ===== 5. Setting up evaluator with stratified sampling =====
+2025-12-28 20:55:22,062 - INFO - Stratified sampled 2000 users for evaluation
+2025-12-28 20:55:22,086 - INFO - Using stratified evaluator for validation set evaluation
+2025-12-28 20:55:22,086 - INFO - ===== 6. Enhanced Bayesian search with focused parameter space =====
+2025-12-28 20:55:22,091 - INFO - Starting enhanced Bayesian search...
+2025-12-28 20:58:29,602 - INFO - Bayesian search completed, best parameters: {'topK': 250, 'alpha': 0.8, 'normalize_similarity': True}
+2025-12-28 20:58:29,602 - INFO - Best Recall@20: 0.135681
+2025-12-28 20:58:29,602 - INFO - ===== 7. Full training with best parameters =====
+2025-12-28 20:58:34,538 - INFO - Full training completed
+2025-12-28 20:58:34,539 - INFO - ===== 8. Generating submission CSV with post-processing, path: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\data\output_data\P3alpha_Enhanced_topK_250_alpha_0.80_20251228_205834.csv =====
+2025-12-28 20:59:03,402 - INFO - P3alpha_Enhanced_topK_250_alpha_0.80_20251228_205834.csv generated successfully!

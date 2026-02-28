@@ -1,0 +1,9 @@
+2026-01-04 00:14:01,100 [INFO] ===== Step 1: Data Analysis =====
+2026-01-04 00:14:02,293 [INFO] Statistics: 27095 Users, 6969 Items, 3043058 Interactions
+2026-01-04 00:14:02,296 [INFO] User Activity: Median=71.0, Mean=112.31
+2026-01-04 00:14:02,298 [INFO] Applied 0.7 weight to 2697 users (> 244.0 interactions)
+2026-01-04 00:14:02,300 [INFO] ===== Step 2: User-based 80/20 Split =====
+2026-01-04 00:14:43,453 [INFO] ===== Step 3: Bayesian Search for Best Alpha/Beta =====
+2026-01-04 00:39:00,583 [INFO] --------------------------------------------------
+2026-01-04 00:39:00,605 [INFO] --------------------------------------------------
+2026-01-04 00:39:00,605 [INFO] ===== Step 4: Full Training & Submission =====

@@ -1,0 +1,45 @@
+2025-12-31 17:29:27,912 - INFO - 
+============================ Start NEW ===========================
+2025-12-31 17:29:27,912 - INFO - ===== 1. Loading data =====
+2025-12-31 17:29:28,327 - INFO - Train shape: (3043058, 2), Target users shape: (27095, 1)
+2025-12-31 17:29:28,331 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-31 17:29:28,391 - INFO - URM_all built, non-zero elements=3043058
+2025-12-31 17:29:42,674 - INFO - Train/val split: train nnz=2423635, val nnz=619423
+2025-12-31 17:29:42,683 - INFO - User groups assigned
+2025-12-31 17:30:32,794 - INFO - 
+============================ Start NEW ===========================
+2025-12-31 17:30:32,795 - INFO - ===== 1. Loading data =====
+2025-12-31 17:30:33,213 - INFO - Train shape: (3043058, 2), Target users shape: (27095, 1)
+2025-12-31 17:30:33,220 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-31 17:30:33,293 - INFO - URM_all built, non-zero elements=3043058
+2025-12-31 17:31:15,695 - INFO - Train/val split: train nnz=2423635, val nnz=619423
+2025-12-31 17:31:15,727 - INFO - User groups assigned
+2025-12-31 18:01:47,571 - INFO - Models initialized
+2025-12-31 18:01:47,572 - INFO - ===== Hyperparameter optimization for all algorithms =====
+2025-12-31 18:01:47,635 - INFO - Optimizing EASE for group low
+2025-12-31 18:26:31,171 - INFO - [low-EASE] Best params: {'l2_norm': 85.76547965633951}
+2025-12-31 18:26:31,171 - INFO - Optimizing ItemKNN for group low
+2025-12-31 18:38:19,661 - INFO - [low-ItemKNN] Best params: {'topK': 67, 'shrink': 12}
+2025-12-31 18:38:19,661 - INFO - Optimizing Graph for group low
+2025-12-31 18:48:08,499 - INFO - [low-Graph] Best params: {'alpha': 0.821575599625331, 'topK': 137}
+2025-12-31 18:48:08,640 - INFO - Optimizing EASE for group mid
+2025-12-31 19:15:17,931 - INFO - [mid-EASE] Best params: {'l2_norm': 131.98019687108246}
+2025-12-31 19:15:17,932 - INFO - Optimizing SLIM for group mid
+2025-12-31 22:04:00,822 - INFO - [mid-SLIM] Best params: {'topK': 50, 'l1_ratio': 0.0001}
+2025-12-31 22:04:00,823 - INFO - Optimizing ItemKNN for group mid
+2025-12-31 22:18:05,337 - INFO - [mid-ItemKNN] Best params: {'topK': 10, 'shrink': 0}
+2025-12-31 22:18:05,337 - INFO - Optimizing Graph for group mid
+2025-12-31 22:29:02,919 - INFO - [mid-Graph] Best params: {'alpha': 0.7524839637534956, 'topK': 10}
+2025-12-31 22:29:03,072 - INFO - Optimizing EASE for group high
+2025-12-31 22:59:16,303 - INFO - [high-EASE] Best params: {'l2_norm': 642.3077150960446}
+2025-12-31 22:59:16,304 - INFO - Optimizing SLIM for group high
+2026-01-01 08:51:07,589 - INFO - [high-SLIM] Best params: {'topK': 50, 'l1_ratio': 0.00012454191676560414}
+2026-01-01 08:51:07,589 - INFO - Optimizing ItemKNN for group high
+2026-01-01 09:10:33,344 - INFO - [high-ItemKNN] Best params: {'topK': 81, 'shrink': 0}
+2026-01-01 09:10:33,345 - INFO - Optimizing Graph for group high
+2026-01-01 09:26:05,168 - INFO - [high-Graph] Best params: {'alpha': 1.0, 'topK': 10}
+2026-01-01 11:09:23,522 - INFO - [low] Best weights: {'EASE': 0.2585910342052653, 'ItemKNN': 0.6046101367815618, 'Graph': 0.13679882901317275}, Recall@20=0.25209
+2026-01-01 13:24:38,911 - INFO - [mid] Best weights: {'EASE': 0.026563085832635103, 'SLIM': 0.4077983346242599, 'ItemKNN': 0.4117720108607306, 'Graph': 0.15386656868237428}, Recall@20=0.15665
+2026-01-01 15:54:28,566 - INFO - [high] Best weights: {'EASE': 0.019950942760283384, 'SLIM': 0.13347812271101067, 'ItemKNN': 0.4416240600344993, 'Graph': 0.4049468744942067}, Recall@20=0.07881
+2026-01-01 16:00:34,133 - INFO - Submission generated
+2026-01-01 16:00:34,133 - INFO - ===== Pipeline finished =====

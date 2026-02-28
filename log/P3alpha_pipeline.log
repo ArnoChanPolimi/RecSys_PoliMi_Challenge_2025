@@ -1,0 +1,40 @@
+2025-12-28 14:26:24,955 - INFO - ===== 1. Loading data =====
+2025-12-28 14:26:25,285 - INFO - Training data loaded successfully, shape=(3043058, 2)
+2025-12-28 14:26:25,290 - INFO - Target users data loaded successfully, shape=(27095, 1)
+2025-12-28 14:26:25,298 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-28 14:26:25,298 - INFO - ===== 2. Building sparse matrix URM_all =====
+2025-12-28 14:26:25,345 - INFO - URM_all built successfully, non-zero elements=3043058
+2025-12-28 14:26:25,345 - INFO - ===== 3. Splitting train/validation sets =====
+2025-12-28 14:26:36,959 - INFO - Train/validation split completed, train=2423635, validation=619423
+2025-12-28 14:26:36,959 - INFO - ===== 4. Setting up evaluator =====
+2025-12-28 14:26:36,961 - INFO - Total users with interactions in validation set: 27095
+2025-12-28 14:26:36,966 - INFO - Randomly sampled 5000 users for evaluation
+2025-12-28 14:26:36,990 - INFO - Using system EvaluatorHoldout for validation set evaluation
+2025-12-28 14:26:36,990 - INFO - ===== 5. Bayesian search for best parameters =====
+2025-12-28 14:26:36,993 - INFO - Starting Bayesian search...
+2025-12-28 14:29:03,371 - INFO - Bayesian search completed, best parameters: {'topK': 155, 'alpha': 0.9, 'normalize_similarity': True}
+2025-12-28 14:29:03,372 - INFO - Best Recall@20: 0.230940
+2025-12-28 14:29:03,373 - INFO - ===== 6. Full training =====
+2025-12-28 14:29:19,747 - INFO - Full training completed
+2025-12-28 14:29:19,750 - INFO - ===== 7. Generating submission CSV, path: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\data\output_data\P3alpha_topK_155_alpha_0.90_norm_True_20251228_142919.csv =====
+2025-12-28 14:29:50,407 - INFO - P3alpha_topK_155_alpha_0.90_norm_True_20251228_142919.csv generated successfully!
+2025-12-28 19:34:18,895 - INFO - ===== 1. Loading data =====
+2025-12-28 19:34:19,228 - INFO - Training data loaded successfully, shape=(3043058, 2)
+2025-12-28 19:34:19,232 - INFO - Target users data loaded successfully, shape=(27095, 1)
+2025-12-28 19:34:19,237 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-28 19:34:19,237 - INFO - ===== 2. Building sparse matrix URM_all =====
+2025-12-28 19:34:19,288 - INFO - URM_all built successfully, non-zero elements=3043058
+2025-12-28 19:34:19,288 - INFO - ===== 3. Splitting train/validation sets =====
+2025-12-28 19:34:50,220 - INFO - Train/validation split completed, train=2423635, validation=619423
+2025-12-28 19:34:50,220 - INFO - ===== 4. Setting up evaluator =====
+2025-12-28 19:34:50,225 - INFO - Total users with interactions in validation set: 27095
+2025-12-28 19:34:50,248 - INFO - Randomly sampled 5000 users for evaluation
+2025-12-28 19:34:50,350 - INFO - Using system EvaluatorHoldout for validation set evaluation
+2025-12-28 19:34:50,350 - INFO - ===== 5. Bayesian search for best parameters =====
+2025-12-28 19:34:50,362 - INFO - Starting Bayesian search...
+2025-12-28 19:58:56,344 - INFO - Bayesian search completed, best parameters: {'topK': 143, 'alpha': 0.99, 'normalize_similarity': True}
+2025-12-28 19:58:56,345 - INFO - Best Recall@20: 0.231946
+2025-12-28 19:58:56,346 - INFO - ===== 6. Full training =====
+2025-12-28 19:59:13,405 - INFO - Full training completed
+2025-12-28 19:59:13,406 - INFO - ===== 7. Generating submission CSV, path: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\data\output_data\P3alpha_topK_143_alpha_0.99_norm_True_20251228_195913.csv =====
+2025-12-28 19:59:48,470 - INFO - P3alpha_topK_143_alpha_0.99_norm_True_20251228_195913.csv generated successfully!

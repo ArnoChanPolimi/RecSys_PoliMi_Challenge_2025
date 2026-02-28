@@ -1,0 +1,1326 @@
+SearchBayesianSkopt: Config 0 Exception. Config: {'l2_norm': 0.06538228436137326} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 1 Exception. Config: {'l2_norm': 0.4013212507772973} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 2 Exception. Config: {'l2_norm': 0.009133226705616733} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 3 Exception. Config: {'l2_norm': 0.00031088492498558995} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 4 Exception. Config: {'l2_norm': 0.00045135215555774797} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 5 Exception. Config: {'l2_norm': 0.004982624021600575} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 6 Exception. Config: {'l2_norm': 0.0020639863623037025} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 7 Exception. Config: {'l2_norm': 0.004442401485591903} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 8 Exception. Config: {'l2_norm': 0.00019782114696282135} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 9 Exception. Config: {'l2_norm': 0.02117255954330478} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Search interrupted. No valid config was found during the initial random initialization
+SearchBayesianSkopt: Config 0 Exception. Config: {'l2_norm': 5.3841327334308315e-05} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 1 Exception. Config: {'l2_norm': 0.0019815824836551506} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 2 Exception. Config: {'l2_norm': 4.609277215827399e-05} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 3 Exception. Config: {'l2_norm': 0.01259457375574301} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 4 Exception. Config: {'l2_norm': 0.0018454245975078332} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 5 Exception. Config: {'l2_norm': 1.3363981158519215e-05} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 6 Exception. Config: {'l2_norm': 0.00369718296771914} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 7 Exception. Config: {'l2_norm': 0.019817998958534595} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 8 Exception. Config: {'l2_norm': 0.0010588744161302353} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 9 Exception. Config: {'l2_norm': 0.0460784441285368} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Search interrupted. No valid config was found during the initial random initialization
+SearchBayesianSkopt: Config 0 Exception. Config: {'l2_norm': 0.00030960326716234334} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 1 Exception. Config: {'l2_norm': 3.899014138771334e-05} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 2 Exception. Config: {'l2_norm': 0.0003354265214154001} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 3 Exception. Config: {'l2_norm': 0.8955315583158402} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 4 Exception. Config: {'l2_norm': 0.2509248188826291} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 5 Exception. Config: {'l2_norm': 0.03865876513383984} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 6 Exception. Config: {'l2_norm': 0.07687671032689204} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 7 Exception. Config: {'l2_norm': 0.26515950411373357} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 8 Exception. Config: {'l2_norm': 0.011286749322229419} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Config 9 Exception. Config: {'l2_norm': 0.016632916816449777} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    recommender_instance, train_time = self._fit_model(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 346, in _fit_model
+    *self.recommender_input_args.CONSTRUCTOR_POSITIONAL_ARGS,
+AttributeError: 'dict' object has no attribute 'CONSTRUCTOR_POSITIONAL_ARGS'
+
+SearchBayesianSkopt: Search interrupted. No valid config was found during the initial random initialization
+SearchBayesianSkopt: Config 0 Exception. Config: {'l2_norm': 1.4540807216256274e-05} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 285, in evaluateRecommender
+    recommended_items = recommender_object.recommend(user_id, at=self.cutoff)
+TypeError: recommend() got an unexpected keyword argument 'at'
+
+SearchBayesianSkopt: Config 1 Exception. Config: {'l2_norm': 0.0007074118711436344} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 285, in evaluateRecommender
+    recommended_items = recommender_object.recommend(user_id, at=self.cutoff)
+TypeError: recommend() got an unexpected keyword argument 'at'
+
+SearchBayesianSkopt: Config 2 Exception. Config: {'l2_norm': 1.2497985330510306e-05} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 285, in evaluateRecommender
+    recommended_items = recommender_object.recommend(user_id, at=self.cutoff)
+TypeError: recommend() got an unexpected keyword argument 'at'
+
+SearchBayesianSkopt: Config 3 Exception. Config: {'l2_norm': 0.6640730190007937} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 285, in evaluateRecommender
+    recommended_items = recommender_object.recommend(user_id, at=self.cutoff)
+TypeError: recommend() got an unexpected keyword argument 'at'
+
+SearchBayesianSkopt: Config 4 Exception. Config: {'l2_norm': 0.0029419184815406836} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 285, in evaluateRecommender
+    recommended_items = recommender_object.recommend(user_id, at=self.cutoff)
+TypeError: recommend() got an unexpected keyword argument 'at'
+
+SearchBayesianSkopt: Config 5 Exception. Config: {'l2_norm': 2.840655058955189e-05} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 285, in evaluateRecommender
+    recommended_items = recommender_object.recommend(user_id, at=self.cutoff)
+TypeError: recommend() got an unexpected keyword argument 'at'
+
+SearchBayesianSkopt: Config 6 Exception. Config: {'l2_norm': 0.3045434424613208} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 285, in evaluateRecommender
+    recommended_items = recommender_object.recommend(user_id, at=self.cutoff)
+TypeError: recommend() got an unexpected keyword argument 'at'
+
+SearchBayesianSkopt: Config 7 Exception. Config: {'l2_norm': 1.9194011303568337e-05} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 285, in evaluateRecommender
+    recommended_items = recommender_object.recommend(user_id, at=self.cutoff)
+TypeError: recommend() got an unexpected keyword argument 'at'
+
+SearchBayesianSkopt: Config 8 Exception. Config: {'l2_norm': 0.003703968918511688} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 285, in evaluateRecommender
+    recommended_items = recommender_object.recommend(user_id, at=self.cutoff)
+TypeError: recommend() got an unexpected keyword argument 'at'
+
+SearchBayesianSkopt: Config 9 Exception. Config: {'l2_norm': 0.0016186665622299006} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 285, in evaluateRecommender
+    recommended_items = recommender_object.recommend(user_id, at=self.cutoff)
+TypeError: recommend() got an unexpected keyword argument 'at'
+
+SearchBayesianSkopt: Search interrupted. No valid config was found during the initial random initialization
+SearchBayesianSkopt: Config 0 Exception. Config: {'l2_norm': 0.09183920132412275} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 278, in evaluateRecommender
+    recommended_items = recommender_object.recommend(user_id, at=self.cutoff)
+TypeError: recommend() got an unexpected keyword argument 'at'
+
+SearchBayesianSkopt: Config 1 Exception. Config: {'l2_norm': 0.4084775343190486} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 278, in evaluateRecommender
+    recommended_items = recommender_object.recommend(user_id, at=self.cutoff)
+TypeError: recommend() got an unexpected keyword argument 'at'
+
+SearchBayesianSkopt: Config 2 Exception. Config: {'l2_norm': 0.15651902744712404} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 278, in evaluateRecommender
+    recommended_items = recommender_object.recommend(user_id, at=self.cutoff)
+TypeError: recommend() got an unexpected keyword argument 'at'
+
+SearchBayesianSkopt: Config 3 Exception. Config: {'l2_norm': 0.18796001383834543} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 278, in evaluateRecommender
+    recommended_items = recommender_object.recommend(user_id, at=self.cutoff)
+TypeError: recommend() got an unexpected keyword argument 'at'
+
+SearchBayesianSkopt: Config 4 Exception. Config: {'l2_norm': 0.0038777435391203737} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 278, in evaluateRecommender
+    recommended_items = recommender_object.recommend(user_id, at=self.cutoff)
+TypeError: recommend() got an unexpected keyword argument 'at'
+
+SearchBayesianSkopt: Config 0 Exception. Config: {'l2_norm': 6.38980915925567e-05} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 283, in evaluateRecommender
+    score = recall_at_k(recommended_items, relevant_items, k=self.cutoff)
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in recall_at_k
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in <listcomp>
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+
+SearchBayesianSkopt: Config 1 Exception. Config: {'l2_norm': 1.0616885973929286e-05} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 283, in evaluateRecommender
+    score = recall_at_k(recommended_items, relevant_items, k=self.cutoff)
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in recall_at_k
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in <listcomp>
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+
+SearchBayesianSkopt: Config 2 Exception. Config: {'l2_norm': 0.0008145601109517091} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 283, in evaluateRecommender
+    score = recall_at_k(recommended_items, relevant_items, k=self.cutoff)
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in recall_at_k
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in <listcomp>
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+
+SearchBayesianSkopt: Config 3 Exception. Config: {'l2_norm': 0.001547061794525063} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 283, in evaluateRecommender
+    score = recall_at_k(recommended_items, relevant_items, k=self.cutoff)
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in recall_at_k
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in <listcomp>
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+
+SearchBayesianSkopt: Config 4 Exception. Config: {'l2_norm': 0.006076662448186693} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 283, in evaluateRecommender
+    score = recall_at_k(recommended_items, relevant_items, k=self.cutoff)
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in recall_at_k
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in <listcomp>
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+
+SearchBayesianSkopt: Config 5 Exception. Config: {'l2_norm': 0.031008915439973667} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 283, in evaluateRecommender
+    score = recall_at_k(recommended_items, relevant_items, k=self.cutoff)
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in recall_at_k
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in <listcomp>
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+
+SearchBayesianSkopt: Config 6 Exception. Config: {'l2_norm': 0.0015988347843046403} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 283, in evaluateRecommender
+    score = recall_at_k(recommended_items, relevant_items, k=self.cutoff)
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in recall_at_k
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in <listcomp>
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+
+SearchBayesianSkopt: Config 7 Exception. Config: {'l2_norm': 2.4381028841265817e-05} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 283, in evaluateRecommender
+    score = recall_at_k(recommended_items, relevant_items, k=self.cutoff)
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in recall_at_k
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in <listcomp>
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+
+SearchBayesianSkopt: Config 8 Exception. Config: {'l2_norm': 0.00034313496981799987} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 283, in evaluateRecommender
+    score = recall_at_k(recommended_items, relevant_items, k=self.cutoff)
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in recall_at_k
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in <listcomp>
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+
+SearchBayesianSkopt: Config 9 Exception. Config: {'l2_norm': 0.002193900240569561} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 283, in evaluateRecommender
+    score = recall_at_k(recommended_items, relevant_items, k=self.cutoff)
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in recall_at_k
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in <listcomp>
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+
+SearchBayesianSkopt: Search interrupted. No valid config was found during the initial random initialization
+SearchBayesianSkopt: Config 0 Exception. Config: {'l2_norm': 0.17636451974026562} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 283, in evaluateRecommender
+    score = recall_at_k(recommended_items, relevant_items, k=self.cutoff)
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in recall_at_k
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in <listcomp>
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+
+SearchBayesianSkopt: Config 1 Exception. Config: {'l2_norm': 0.005032547855192778} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 283, in evaluateRecommender
+    score = recall_at_k(recommended_items, relevant_items, k=self.cutoff)
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in recall_at_k
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in <listcomp>
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+
+SearchBayesianSkopt: Config 2 Exception. Config: {'l2_norm': 0.46805371518448946} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 283, in evaluateRecommender
+    score = recall_at_k(recommended_items, relevant_items, k=self.cutoff)
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in recall_at_k
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in <listcomp>
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+
+SearchBayesianSkopt: Config 3 Exception. Config: {'l2_norm': 0.030259031343037607} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 283, in evaluateRecommender
+    score = recall_at_k(recommended_items, relevant_items, k=self.cutoff)
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in recall_at_k
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in <listcomp>
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+
+SearchBayesianSkopt: Config 4 Exception. Config: {'l2_norm': 0.005096358985959437} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 283, in evaluateRecommender
+    score = recall_at_k(recommended_items, relevant_items, k=self.cutoff)
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in recall_at_k
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in <listcomp>
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+
+SearchBayesianSkopt: Config 5 Exception. Config: {'l2_norm': 0.0194247553515515} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 283, in evaluateRecommender
+    score = recall_at_k(recommended_items, relevant_items, k=self.cutoff)
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in recall_at_k
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in <listcomp>
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+
+SearchBayesianSkopt: Config 6 Exception. Config: {'l2_norm': 0.059441957100203016} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 283, in evaluateRecommender
+    score = recall_at_k(recommended_items, relevant_items, k=self.cutoff)
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in recall_at_k
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in <listcomp>
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+
+SearchBayesianSkopt: Config 7 Exception. Config: {'l2_norm': 0.0018795284564891057} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 283, in evaluateRecommender
+    score = recall_at_k(recommended_items, relevant_items, k=self.cutoff)
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in recall_at_k
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in <listcomp>
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+
+SearchBayesianSkopt: Config 8 Exception. Config: {'l2_norm': 0.041109193151162994} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 283, in evaluateRecommender
+    score = recall_at_k(recommended_items, relevant_items, k=self.cutoff)
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in recall_at_k
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in <listcomp>
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+
+SearchBayesianSkopt: Config 9 Exception. Config: {'l2_norm': 4.4963052457845166e-05} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 283, in evaluateRecommender
+    score = recall_at_k(recommended_items, relevant_items, k=self.cutoff)
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in recall_at_k
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in <listcomp>
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+
+SearchBayesianSkopt: Search interrupted. No valid config was found during the initial random initialization
+SearchBayesianSkopt: Config 0 Exception. Config: {'l2_norm': 0.031944935736323114} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 281, in evaluateRecommender
+    score = recall_at_k(recommended_items, relevant_items, k=self.cutoff)
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in recall_at_k
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in <listcomp>
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+
+SearchBayesianSkopt: Config 1 Exception. Config: {'l2_norm': 2.0371573241094453e-05} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 281, in evaluateRecommender
+    score = recall_at_k(recommended_items, relevant_items, k=self.cutoff)
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in recall_at_k
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in <listcomp>
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+
+SearchBayesianSkopt: Config 2 Exception. Config: {'l2_norm': 0.010237967830044143} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 281, in evaluateRecommender
+    score = recall_at_k(recommended_items, relevant_items, k=self.cutoff)
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in recall_at_k
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in <listcomp>
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+
+SearchBayesianSkopt: Config 3 Exception. Config: {'l2_norm': 0.000901019701020802} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 281, in evaluateRecommender
+    score = recall_at_k(recommended_items, relevant_items, k=self.cutoff)
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in recall_at_k
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in <listcomp>
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+
+SearchBayesianSkopt: Config 4 Exception. Config: {'l2_norm': 0.004946402472072247} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 281, in evaluateRecommender
+    score = recall_at_k(recommended_items, relevant_items, k=self.cutoff)
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in recall_at_k
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in <listcomp>
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+
+SearchBayesianSkopt: Config 5 Exception. Config: {'l2_norm': 0.0017213108888285593} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 281, in evaluateRecommender
+    score = recall_at_k(recommended_items, relevant_items, k=self.cutoff)
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in recall_at_k
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in <listcomp>
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+
+SearchBayesianSkopt: Config 6 Exception. Config: {'l2_norm': 0.004706008787561293} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 281, in evaluateRecommender
+    score = recall_at_k(recommended_items, relevant_items, k=self.cutoff)
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in recall_at_k
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in <listcomp>
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+
+SearchBayesianSkopt: Config 7 Exception. Config: {'l2_norm': 1.3274992237715689e-05} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 281, in evaluateRecommender
+    score = recall_at_k(recommended_items, relevant_items, k=self.cutoff)
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in recall_at_k
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in <listcomp>
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+
+SearchBayesianSkopt: Config 8 Exception. Config: {'l2_norm': 0.004083417172376503} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 281, in evaluateRecommender
+    score = recall_at_k(recommended_items, relevant_items, k=self.cutoff)
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in recall_at_k
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in <listcomp>
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+
+SearchBayesianSkopt: Config 9 Exception. Config: {'l2_norm': 0.0014839175722944288} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 281, in evaluateRecommender
+    score = recall_at_k(recommended_items, relevant_items, k=self.cutoff)
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in recall_at_k
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 184, in <listcomp>
+    hits = sum([1 for i in recommended_items[:k] if i in relevant_items])
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+
+SearchBayesianSkopt: Search interrupted. No valid config was found during the initial random initialization
+SearchBayesianSkopt: Config 0 Exception. Config: {'l2_norm': 0.15978050671281216} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 277, in evaluateRecommender
+    scores = recommender_object._compute_item_score(user_id)  # 得到评分
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\Recommenders\EASE_R\EASE_R_Recommender.py", line 132, in _compute_score_W_dense
+    user_profile_array = self.URM_train[user_id_array]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 47, in __getitem__
+    row, col = self._validate_indices(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 155, in _validate_indices
+    raise IndexError('row index (%d) out of range' % row)
+IndexError: row index (9200) out of range
+
+SearchBayesianSkopt: Config 1 Exception. Config: {'l2_norm': 4.288244443070039e-05} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 277, in evaluateRecommender
+    scores = recommender_object._compute_item_score(user_id)  # 得到评分
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\Recommenders\EASE_R\EASE_R_Recommender.py", line 132, in _compute_score_W_dense
+    user_profile_array = self.URM_train[user_id_array]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 47, in __getitem__
+    row, col = self._validate_indices(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 155, in _validate_indices
+    raise IndexError('row index (%d) out of range' % row)
+IndexError: row index (9200) out of range
+
+SearchBayesianSkopt: Config 2 Exception. Config: {'l2_norm': 0.0012326866044655965} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 277, in evaluateRecommender
+    scores = recommender_object._compute_item_score(user_id)  # 得到评分
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\Recommenders\EASE_R\EASE_R_Recommender.py", line 132, in _compute_score_W_dense
+    user_profile_array = self.URM_train[user_id_array]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 47, in __getitem__
+    row, col = self._validate_indices(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 155, in _validate_indices
+    raise IndexError('row index (%d) out of range' % row)
+IndexError: row index (9200) out of range
+
+SearchBayesianSkopt: Config 3 Exception. Config: {'l2_norm': 0.00013329015056333927} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 277, in evaluateRecommender
+    scores = recommender_object._compute_item_score(user_id)  # 得到评分
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\Recommenders\EASE_R\EASE_R_Recommender.py", line 132, in _compute_score_W_dense
+    user_profile_array = self.URM_train[user_id_array]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 47, in __getitem__
+    row, col = self._validate_indices(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 155, in _validate_indices
+    raise IndexError('row index (%d) out of range' % row)
+IndexError: row index (9200) out of range
+
+SearchBayesianSkopt: Config 4 Exception. Config: {'l2_norm': 0.001561646963358852} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 277, in evaluateRecommender
+    scores = recommender_object._compute_item_score(user_id)  # 得到评分
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\Recommenders\EASE_R\EASE_R_Recommender.py", line 132, in _compute_score_W_dense
+    user_profile_array = self.URM_train[user_id_array]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 47, in __getitem__
+    row, col = self._validate_indices(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 155, in _validate_indices
+    raise IndexError('row index (%d) out of range' % row)
+IndexError: row index (9200) out of range
+
+SearchBayesianSkopt: Config 5 Exception. Config: {'l2_norm': 0.006846412260171115} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 277, in evaluateRecommender
+    scores = recommender_object._compute_item_score(user_id)  # 得到评分
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\Recommenders\EASE_R\EASE_R_Recommender.py", line 132, in _compute_score_W_dense
+    user_profile_array = self.URM_train[user_id_array]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 47, in __getitem__
+    row, col = self._validate_indices(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 155, in _validate_indices
+    raise IndexError('row index (%d) out of range' % row)
+IndexError: row index (9200) out of range
+
+SearchBayesianSkopt: Config 6 Exception. Config: {'l2_norm': 0.0001652327245403774} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 277, in evaluateRecommender
+    scores = recommender_object._compute_item_score(user_id)  # 得到评分
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\Recommenders\EASE_R\EASE_R_Recommender.py", line 132, in _compute_score_W_dense
+    user_profile_array = self.URM_train[user_id_array]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 47, in __getitem__
+    row, col = self._validate_indices(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 155, in _validate_indices
+    raise IndexError('row index (%d) out of range' % row)
+IndexError: row index (9200) out of range
+
+SearchBayesianSkopt: Config 7 Exception. Config: {'l2_norm': 0.0007468484332932256} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 277, in evaluateRecommender
+    scores = recommender_object._compute_item_score(user_id)  # 得到评分
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\Recommenders\EASE_R\EASE_R_Recommender.py", line 132, in _compute_score_W_dense
+    user_profile_array = self.URM_train[user_id_array]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 47, in __getitem__
+    row, col = self._validate_indices(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 155, in _validate_indices
+    raise IndexError('row index (%d) out of range' % row)
+IndexError: row index (9200) out of range
+
+SearchBayesianSkopt: Config 8 Exception. Config: {'l2_norm': 0.017872560017738716} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 277, in evaluateRecommender
+    scores = recommender_object._compute_item_score(user_id)  # 得到评分
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\Recommenders\EASE_R\EASE_R_Recommender.py", line 132, in _compute_score_W_dense
+    user_profile_array = self.URM_train[user_id_array]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 47, in __getitem__
+    row, col = self._validate_indices(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 155, in _validate_indices
+    raise IndexError('row index (%d) out of range' % row)
+IndexError: row index (9200) out of range
+
+SearchBayesianSkopt: Config 9 Exception. Config: {'l2_norm': 9.327032440352152e-05} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 277, in evaluateRecommender
+    scores = recommender_object._compute_item_score(user_id)  # 得到评分
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\Recommenders\EASE_R\EASE_R_Recommender.py", line 132, in _compute_score_W_dense
+    user_profile_array = self.URM_train[user_id_array]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 47, in __getitem__
+    row, col = self._validate_indices(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 155, in _validate_indices
+    raise IndexError('row index (%d) out of range' % row)
+IndexError: row index (9200) out of range
+
+SearchBayesianSkopt: Search interrupted. No valid config was found during the initial random initialization
+SearchBayesianSkopt: Config 0 Exception. Config: {'l2_norm': 0.00021706471762543162} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 277, in evaluateRecommender
+    scores = recommender_object._compute_item_score(user_id)  # 得到评分
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\Recommenders\EASE_R\EASE_R_Recommender.py", line 132, in _compute_score_W_dense
+    user_profile_array = self.URM_train[user_id_array]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 47, in __getitem__
+    row, col = self._validate_indices(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 155, in _validate_indices
+    raise IndexError('row index (%d) out of range' % row)
+IndexError: row index (9200) out of range
+
+SearchBayesianSkopt: Config 1 Exception. Config: {'l2_norm': 0.0003987957327331131} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 277, in evaluateRecommender
+    scores = recommender_object._compute_item_score(user_id)  # 得到评分
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\Recommenders\EASE_R\EASE_R_Recommender.py", line 132, in _compute_score_W_dense
+    user_profile_array = self.URM_train[user_id_array]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 47, in __getitem__
+    row, col = self._validate_indices(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 155, in _validate_indices
+    raise IndexError('row index (%d) out of range' % row)
+IndexError: row index (9200) out of range
+
+SearchBayesianSkopt: Config 2 Exception. Config: {'l2_norm': 0.00013893795969550883} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 277, in evaluateRecommender
+    scores = recommender_object._compute_item_score(user_id)  # 得到评分
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\Recommenders\EASE_R\EASE_R_Recommender.py", line 132, in _compute_score_W_dense
+    user_profile_array = self.URM_train[user_id_array]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 47, in __getitem__
+    row, col = self._validate_indices(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 155, in _validate_indices
+    raise IndexError('row index (%d) out of range' % row)
+IndexError: row index (9200) out of range
+
+SearchBayesianSkopt: Config 3 Exception. Config: {'l2_norm': 0.026131300458017682} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 277, in evaluateRecommender
+    scores = recommender_object._compute_item_score(user_id)  # 得到评分
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\Recommenders\EASE_R\EASE_R_Recommender.py", line 132, in _compute_score_W_dense
+    user_profile_array = self.URM_train[user_id_array]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 47, in __getitem__
+    row, col = self._validate_indices(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 155, in _validate_indices
+    raise IndexError('row index (%d) out of range' % row)
+IndexError: row index (9200) out of range
+
+SearchBayesianSkopt: Config 4 Exception. Config: {'l2_norm': 0.07092897320937931} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 277, in evaluateRecommender
+    scores = recommender_object._compute_item_score(user_id)  # 得到评分
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\Recommenders\EASE_R\EASE_R_Recommender.py", line 132, in _compute_score_W_dense
+    user_profile_array = self.URM_train[user_id_array]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 47, in __getitem__
+    row, col = self._validate_indices(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 155, in _validate_indices
+    raise IndexError('row index (%d) out of range' % row)
+IndexError: row index (9200) out of range
+
+SearchBayesianSkopt: Config 5 Exception. Config: {'l2_norm': 0.0008613004863758265} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 277, in evaluateRecommender
+    scores = recommender_object._compute_item_score(user_id)  # 得到评分
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\Recommenders\EASE_R\EASE_R_Recommender.py", line 132, in _compute_score_W_dense
+    user_profile_array = self.URM_train[user_id_array]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 47, in __getitem__
+    row, col = self._validate_indices(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 155, in _validate_indices
+    raise IndexError('row index (%d) out of range' % row)
+IndexError: row index (9200) out of range
+
+SearchBayesianSkopt: Config 6 Exception. Config: {'l2_norm': 6.538053598368509e-05} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 277, in evaluateRecommender
+    scores = recommender_object._compute_item_score(user_id)  # 得到评分
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\Recommenders\EASE_R\EASE_R_Recommender.py", line 132, in _compute_score_W_dense
+    user_profile_array = self.URM_train[user_id_array]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 47, in __getitem__
+    row, col = self._validate_indices(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 155, in _validate_indices
+    raise IndexError('row index (%d) out of range' % row)
+IndexError: row index (9200) out of range
+
+SearchBayesianSkopt: Config 7 Exception. Config: {'l2_norm': 0.0006079504988858777} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 277, in evaluateRecommender
+    scores = recommender_object._compute_item_score(user_id)  # 得到评分
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\Recommenders\EASE_R\EASE_R_Recommender.py", line 132, in _compute_score_W_dense
+    user_profile_array = self.URM_train[user_id_array]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 47, in __getitem__
+    row, col = self._validate_indices(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 155, in _validate_indices
+    raise IndexError('row index (%d) out of range' % row)
+IndexError: row index (9200) out of range
+
+SearchBayesianSkopt: Config 8 Exception. Config: {'l2_norm': 0.0038226336550557464} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 277, in evaluateRecommender
+    scores = recommender_object._compute_item_score(user_id)  # 得到评分
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\Recommenders\EASE_R\EASE_R_Recommender.py", line 132, in _compute_score_W_dense
+    user_profile_array = self.URM_train[user_id_array]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 47, in __getitem__
+    row, col = self._validate_indices(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 155, in _validate_indices
+    raise IndexError('row index (%d) out of range' % row)
+IndexError: row index (9200) out of range
+
+SearchBayesianSkopt: Config 9 Exception. Config: {'l2_norm': 1.4867150443186907e-05} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 635, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 392, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 277, in evaluateRecommender
+    scores = recommender_object._compute_item_score(user_id)  # 得到评分
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\Recommenders\EASE_R\EASE_R_Recommender.py", line 132, in _compute_score_W_dense
+    user_profile_array = self.URM_train[user_id_array]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 47, in __getitem__
+    row, col = self._validate_indices(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 155, in _validate_indices
+    raise IndexError('row index (%d) out of range' % row)
+IndexError: row index (9200) out of range
+
+SearchBayesianSkopt: Search interrupted. No valid config was found during the initial random initialization
+SearchBayesianSkopt: Config 0 Exception. Config: {'l2_norm': 0.11572778826169669} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 277, in evaluateRecommender
+    scores = recommender_object._compute_item_score(user_id)  # 得到评分
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\Recommenders\EASE_R\EASE_R_Recommender.py", line 132, in _compute_score_W_dense
+    user_profile_array = self.URM_train[user_id_array]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 47, in __getitem__
+    row, col = self._validate_indices(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 155, in _validate_indices
+    raise IndexError('row index (%d) out of range' % row)
+IndexError: row index (9200) out of range
+
+SearchBayesianSkopt: Config 1 Exception. Config: {'l2_norm': 0.004776588167928396} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 277, in evaluateRecommender
+    scores = recommender_object._compute_item_score(user_id)  # 得到评分
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\Recommenders\EASE_R\EASE_R_Recommender.py", line 132, in _compute_score_W_dense
+    user_profile_array = self.URM_train[user_id_array]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 47, in __getitem__
+    row, col = self._validate_indices(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 155, in _validate_indices
+    raise IndexError('row index (%d) out of range' % row)
+IndexError: row index (9200) out of range
+
+SearchBayesianSkopt: Config 2 Exception. Config: {'l2_norm': 0.06785299117778762} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 277, in evaluateRecommender
+    scores = recommender_object._compute_item_score(user_id)  # 得到评分
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\Recommenders\EASE_R\EASE_R_Recommender.py", line 132, in _compute_score_W_dense
+    user_profile_array = self.URM_train[user_id_array]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 47, in __getitem__
+    row, col = self._validate_indices(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 155, in _validate_indices
+    raise IndexError('row index (%d) out of range' % row)
+IndexError: row index (9200) out of range
+
+SearchBayesianSkopt: Config 3 Exception. Config: {'l2_norm': 0.0036365879655804283} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 277, in evaluateRecommender
+    scores = recommender_object._compute_item_score(user_id)  # 得到评分
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\Recommenders\EASE_R\EASE_R_Recommender.py", line 132, in _compute_score_W_dense
+    user_profile_array = self.URM_train[user_id_array]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 47, in __getitem__
+    row, col = self._validate_indices(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 155, in _validate_indices
+    raise IndexError('row index (%d) out of range' % row)
+IndexError: row index (9200) out of range
+
+SearchBayesianSkopt: Config 4 Exception. Config: {'l2_norm': 0.3633455919691343} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 277, in evaluateRecommender
+    scores = recommender_object._compute_item_score(user_id)  # 得到评分
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\Recommenders\EASE_R\EASE_R_Recommender.py", line 132, in _compute_score_W_dense
+    user_profile_array = self.URM_train[user_id_array]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 47, in __getitem__
+    row, col = self._validate_indices(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 155, in _validate_indices
+    raise IndexError('row index (%d) out of range' % row)
+IndexError: row index (9200) out of range
+
+SearchBayesianSkopt: Config 5 Exception. Config: {'l2_norm': 0.001032026691870768} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 277, in evaluateRecommender
+    scores = recommender_object._compute_item_score(user_id)  # 得到评分
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\Recommenders\EASE_R\EASE_R_Recommender.py", line 132, in _compute_score_W_dense
+    user_profile_array = self.URM_train[user_id_array]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 47, in __getitem__
+    row, col = self._validate_indices(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 155, in _validate_indices
+    raise IndexError('row index (%d) out of range' % row)
+IndexError: row index (9200) out of range
+
+SearchBayesianSkopt: Config 6 Exception. Config: {'l2_norm': 0.0017758493910164158} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 277, in evaluateRecommender
+    scores = recommender_object._compute_item_score(user_id)  # 得到评分
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\Recommenders\EASE_R\EASE_R_Recommender.py", line 132, in _compute_score_W_dense
+    user_profile_array = self.URM_train[user_id_array]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 47, in __getitem__
+    row, col = self._validate_indices(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 155, in _validate_indices
+    raise IndexError('row index (%d) out of range' % row)
+IndexError: row index (9200) out of range
+
+SearchBayesianSkopt: Config 7 Exception. Config: {'l2_norm': 0.00015437864438130484} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 277, in evaluateRecommender
+    scores = recommender_object._compute_item_score(user_id)  # 得到评分
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\Recommenders\EASE_R\EASE_R_Recommender.py", line 132, in _compute_score_W_dense
+    user_profile_array = self.URM_train[user_id_array]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 47, in __getitem__
+    row, col = self._validate_indices(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 155, in _validate_indices
+    raise IndexError('row index (%d) out of range' % row)
+IndexError: row index (9200) out of range
+
+SearchBayesianSkopt: Config 8 Exception. Config: {'l2_norm': 0.0020552019439427226} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 277, in evaluateRecommender
+    scores = recommender_object._compute_item_score(user_id)  # 得到评分
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\Recommenders\EASE_R\EASE_R_Recommender.py", line 132, in _compute_score_W_dense
+    user_profile_array = self.URM_train[user_id_array]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 47, in __getitem__
+    row, col = self._validate_indices(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 155, in _validate_indices
+    raise IndexError('row index (%d) out of range' % row)
+IndexError: row index (9200) out of range
+
+SearchBayesianSkopt: Config 9 Exception. Config: {'l2_norm': 1.8080762469115494e-05} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\notebooks\Top_Rank_Hybrid_Recommender.py", line 277, in evaluateRecommender
+    scores = recommender_object._compute_item_score(user_id)  # 得到评分
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\Recommenders\EASE_R\EASE_R_Recommender.py", line 132, in _compute_score_W_dense
+    user_profile_array = self.URM_train[user_id_array]
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 47, in __getitem__
+    row, col = self._validate_indices(key)
+  File "D:\appsource\Miniconda\envs\recsys\lib\site-packages\scipy\sparse\_index.py", line 155, in _validate_indices
+    raise IndexError('row index (%d) out of range' % row)
+IndexError: row index (9200) out of range
+
+SearchBayesianSkopt: Search interrupted. No valid config was found during the initial random initialization
+SearchBayesianSkopt: Config 0 Exception. Config: {'l2_norm': 0.00014294794910970282} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+TypeError: cannot unpack non-iterable numpy.float64 object
+
+SearchBayesianSkopt: Config 1 Exception. Config: {'l2_norm': 0.03659796779140088} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+TypeError: cannot unpack non-iterable numpy.float64 object
+
+SearchBayesianSkopt: Config 2 Exception. Config: {'l2_norm': 0.7784032444201928} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+TypeError: cannot unpack non-iterable numpy.float64 object
+
+SearchBayesianSkopt: Config 3 Exception. Config: {'l2_norm': 0.2713061818349052} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+TypeError: cannot unpack non-iterable numpy.float64 object
+
+SearchBayesianSkopt: Config 4 Exception. Config: {'l2_norm': 8.567847243564672e-05} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+TypeError: cannot unpack non-iterable numpy.float64 object
+
+SearchBayesianSkopt: Config 5 Exception. Config: {'l2_norm': 0.013255603488133183} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+TypeError: cannot unpack non-iterable numpy.float64 object
+
+SearchBayesianSkopt: Config 6 Exception. Config: {'l2_norm': 0.0003597782327747877} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+TypeError: cannot unpack non-iterable numpy.float64 object
+
+SearchBayesianSkopt: Config 7 Exception. Config: {'l2_norm': 0.00838500147673227} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+TypeError: cannot unpack non-iterable numpy.float64 object
+
+SearchBayesianSkopt: Config 8 Exception. Config: {'l2_norm': 0.00013461392190503978} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+TypeError: cannot unpack non-iterable numpy.float64 object
+
+SearchBayesianSkopt: Config 9 Exception. Config: {'l2_norm': 0.0009519038968847306} - Exception: Traceback (most recent call last):
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 629, in _objective_function
+    result_df, recommender_instance = self._evaluate_on_validation(
+  File "D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\HyperparameterTuning\SearchAbstractClass.py", line 386, in _evaluate_on_validation
+    result_df, _ = self.evaluator_validation.evaluateRecommender(
+TypeError: cannot unpack non-iterable numpy.float64 object
+
+SearchBayesianSkopt: Search interrupted. No valid config was found during the initial random initialization

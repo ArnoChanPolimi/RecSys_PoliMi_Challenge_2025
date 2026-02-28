@@ -1,0 +1,401 @@
+2025-12-30 14:39:33,980 - INFO - 
+============================ Start NEW ===========================
+2025-12-30 14:39:33,980 - INFO - ===== 1. Loading data =====
+2025-12-30 14:39:34,325 - INFO - Training data loaded, shape=(3043058, 2)
+2025-12-30 14:39:34,330 - INFO - Target users loaded, shape=(27095, 1)
+2025-12-30 14:39:34,335 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-30 14:39:34,335 - INFO - ===== 2. Building URM =====
+2025-12-30 14:39:34,396 - INFO - URM_all built, non-zero elements=3043058
+2025-12-30 14:39:34,396 - INFO - ===== 3. Splitting train/validation sets =====
+2025-12-30 14:39:44,248 - INFO - Train/validation split done, train nnz=2423635, val nnz=619423
+2025-12-30 14:39:44,248 - INFO - Total train interactions: 2423635
+2025-12-30 14:39:44,248 - INFO - Total validation interactions: 619423
+2025-12-30 14:39:46,909 - INFO - Train split saved at: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\Hybird_train_split.csv
+2025-12-30 14:39:46,909 - INFO - Validation split saved at: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\Hybird_val_split.csv
+2025-12-30 14:39:46,909 - INFO - ===== 3b. User grouping based on actual data distribution =====
+2025-12-30 14:39:46,925 - INFO - User grouping results:
+2025-12-30 14:39:46,925 - INFO -   Thresholds: low <= 47, mid <= 108, high > 108
+2025-12-30 14:39:46,925 - INFO -   Group distribution: low=8979 (33.1%), mid=8922 (32.9%), high=9194 (33.9%)
+2025-12-30 14:39:46,925 - INFO - ===== 3c. Saving user groups to CSV =====
+2025-12-30 14:39:46,946 - INFO - User groups CSV saved at: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\user_groups.csv
+2025-12-30 14:39:46,967 - INFO - Note: NumExpr detected 16 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2025-12-30 14:39:46,967 - INFO - NumExpr defaulting to 8 threads.
+2025-12-30 14:40:25,748 - INFO - Group low train/val CSV saved: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\groups\low_data.csv
+2025-12-30 14:41:04,936 - INFO - Group mid train/val CSV saved: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\groups\mid_data.csv
+2025-12-30 14:41:45,928 - INFO - Group high train/val CSV saved: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\groups\high_data.csv
+2025-12-30 14:41:45,929 - INFO - ===== 4. Initializing models with fixed parameters =====
+2025-12-30 14:50:36,551 - INFO - Models initialized
+2025-12-30 14:50:36,551 - INFO - ===== 9. Bayesian optimization of weights =====
+2025-12-30 14:50:36,551 - INFO - ===== 9. Bayesian optimization of EASE per group =====
+2025-12-30 14:50:36,551 - INFO - --- Optimizing EASE for group low ---
+2025-12-30 15:28:52,517 - INFO - 
+============================ Start NEW ===========================
+2025-12-30 15:28:52,518 - INFO - ===== 1. Loading data =====
+2025-12-30 15:28:52,887 - INFO - Training data loaded, shape=(3043058, 2)
+2025-12-30 15:28:52,891 - INFO - Target users loaded, shape=(27095, 1)
+2025-12-30 15:28:52,896 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-30 15:28:52,896 - INFO - ===== 2. Building URM =====
+2025-12-30 15:28:52,942 - INFO - URM_all built, non-zero elements=3043058
+2025-12-30 15:28:52,942 - INFO - ===== 3. Splitting train/validation sets =====
+2025-12-30 15:29:05,227 - INFO - Train/validation split done, train nnz=2423635, val nnz=619423
+2025-12-30 15:29:05,227 - INFO - Total train interactions: 2423635
+2025-12-30 15:29:05,227 - INFO - Total validation interactions: 619423
+2025-12-30 15:29:07,061 - INFO - Train split saved at: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\Hybird_train_split.csv
+2025-12-30 15:29:07,062 - INFO - Validation split saved at: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\Hybird_val_split.csv
+2025-12-30 15:29:07,062 - INFO - ===== 3b. User grouping based on actual data distribution =====
+2025-12-30 15:29:07,083 - INFO - User grouping results:
+2025-12-30 15:29:07,083 - INFO -   Thresholds: low <= 47, mid <= 108, high > 108
+2025-12-30 15:29:07,083 - INFO -   Group distribution: low=8979 (33.1%), mid=8922 (32.9%), high=9194 (33.9%)
+2025-12-30 15:29:07,083 - INFO - ===== 3c. Saving user groups to CSV =====
+2025-12-30 15:29:07,107 - INFO - User groups CSV saved at: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\user_groups.csv
+2025-12-30 15:29:36,445 - INFO - Group low train/val CSV saved: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\groups\low_data.csv
+2025-12-30 15:30:05,903 - INFO - Group mid train/val CSV saved: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\groups\mid_data.csv
+2025-12-30 15:30:36,685 - INFO - Group high train/val CSV saved: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\groups\high_data.csv
+2025-12-30 15:30:36,685 - INFO - ===== 4. Initializing models with fixed parameters =====
+2025-12-30 15:39:10,148 - INFO - Models initialized
+2025-12-30 15:39:10,148 - INFO - ===== 9. Bayesian optimization of weights =====
+2025-12-30 15:39:10,148 - INFO - ===== 9. Bayesian optimization of EASE per group =====
+2025-12-30 15:39:10,149 - INFO - --- Optimizing EASE for group low ---
+2025-12-30 23:54:08,618 - INFO - 
+============================ Start NEW ===========================
+2025-12-30 23:54:08,619 - INFO - ===== 1. Loading data =====
+2025-12-30 23:54:09,057 - INFO - Training data loaded, shape=(3043058, 2)
+2025-12-30 23:54:09,063 - INFO - Target users loaded, shape=(27095, 1)
+2025-12-30 23:54:09,069 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-30 23:54:09,070 - INFO - ===== 2. Building URM =====
+2025-12-30 23:54:09,119 - INFO - URM_all built, non-zero elements=3043058
+2025-12-30 23:54:09,119 - INFO - ===== 3. Splitting train/validation sets =====
+2025-12-30 23:54:24,348 - INFO - Train/validation split done, train nnz=2423635, val nnz=619423
+2025-12-30 23:54:24,348 - INFO - Total train interactions: 2423635
+2025-12-30 23:54:24,348 - INFO - Total validation interactions: 619423
+2025-12-30 23:54:27,087 - INFO - Train split saved at: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\Hybird_train_split.csv
+2025-12-30 23:54:27,087 - INFO - Validation split saved at: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\Hybird_val_split.csv
+2025-12-30 23:54:27,087 - INFO - ===== 3b. User grouping based on actual data distribution =====
+2025-12-30 23:54:27,115 - INFO - User grouping results:
+2025-12-30 23:54:27,116 - INFO -   Thresholds: low <= 47, mid <= 108, high > 108
+2025-12-30 23:54:27,116 - INFO -   Group distribution: low=8979 (33.1%), mid=8922 (32.9%), high=9194 (33.9%)
+2025-12-30 23:54:27,116 - INFO - ===== 3c. Saving user groups to CSV =====
+2025-12-30 23:54:27,155 - INFO - User groups CSV saved at: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\user_groups.csv
+2025-12-30 23:55:00,502 - INFO - Group low train/val CSV saved: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\groups\low_data.csv
+2025-12-30 23:55:33,399 - INFO - Group mid train/val CSV saved: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\groups\mid_data.csv
+2025-12-30 23:56:11,252 - INFO - Group high train/val CSV saved: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\groups\high_data.csv
+2025-12-30 23:56:11,252 - INFO - ===== 4. Initializing models with fixed parameters =====
+2025-12-31 00:08:55,578 - INFO - Models initialized
+2025-12-31 00:08:55,579 - INFO - ===== 9. Bayesian optimization of weights =====
+2025-12-31 00:08:55,579 - INFO - ===== 9. Bayesian optimization of EASE per group =====
+2025-12-31 00:08:55,580 - INFO - --- Optimizing EASE for group low ---
+2025-12-31 02:09:18,804 - INFO - 
+============================ Start NEW ===========================
+2025-12-31 02:09:18,804 - INFO - ===== 1. Loading data =====
+2025-12-31 02:09:19,365 - INFO - Training data loaded, shape=(3043058, 2)
+2025-12-31 02:09:19,370 - INFO - Target users loaded, shape=(27095, 1)
+2025-12-31 02:09:19,377 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-31 02:09:19,378 - INFO - ===== 2. Building URM =====
+2025-12-31 02:09:19,447 - INFO - URM_all built, non-zero elements=3043058
+2025-12-31 02:09:19,449 - INFO - ===== 3. Splitting train/validation sets =====
+2025-12-31 02:09:32,687 - INFO - Train/validation split done, train nnz=2423635, val nnz=619423
+2025-12-31 02:09:32,687 - INFO - Total train interactions: 2423635
+2025-12-31 02:09:32,687 - INFO - Total validation interactions: 619423
+2025-12-31 02:09:34,298 - INFO - Train split saved at: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\Hybird_train_split.csv
+2025-12-31 02:09:34,298 - INFO - Validation split saved at: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\Hybird_val_split.csv
+2025-12-31 02:09:34,299 - INFO - ===== 3b. User grouping based on actual data distribution =====
+2025-12-31 02:09:34,313 - INFO - User grouping results:
+2025-12-31 02:09:34,313 - INFO -   Thresholds: low <= 47, mid <= 108, high > 108
+2025-12-31 02:09:34,313 - INFO -   Group distribution: low=8979 (33.1%), mid=8922 (32.9%), high=9194 (33.9%)
+2025-12-31 02:09:34,313 - INFO - ===== 3c. Saving user groups to CSV =====
+2025-12-31 02:09:34,332 - INFO - User groups CSV saved at: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\user_groups.csv
+2025-12-31 02:10:02,453 - INFO - Group low train/val CSV saved: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\groups\low_data.csv
+2025-12-31 02:10:31,180 - INFO - Group mid train/val CSV saved: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\groups\mid_data.csv
+2025-12-31 02:11:01,890 - INFO - Group high train/val CSV saved: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\groups\high_data.csv
+2025-12-31 02:11:01,890 - INFO - ===== 4. Initializing models with fixed parameters =====
+2025-12-31 02:37:11,076 - INFO - Models initialized
+2025-12-31 02:37:11,076 - INFO - ===== 9. Bayesian optimization of weights =====
+2025-12-31 02:37:11,077 - INFO - ===== 9. Bayesian optimization of EASE per group =====
+2025-12-31 02:37:11,077 - INFO - --- Optimizing EASE for group low ---
+2025-12-31 03:24:04,114 - INFO - 
+============================ Start NEW ===========================
+2025-12-31 03:24:04,114 - INFO - ===== 1. Loading data =====
+2025-12-31 03:24:04,470 - INFO - Training data loaded, shape=(3043058, 2)
+2025-12-31 03:24:04,475 - INFO - Target users loaded, shape=(27095, 1)
+2025-12-31 03:24:04,479 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-31 03:24:04,479 - INFO - ===== 2. Building URM =====
+2025-12-31 03:24:04,528 - INFO - URM_all built, non-zero elements=3043058
+2025-12-31 03:24:04,529 - INFO - ===== 3. Splitting train/validation sets =====
+2025-12-31 03:24:15,394 - INFO - Train/validation split done, train nnz=2423635, val nnz=619423
+2025-12-31 03:24:15,395 - INFO - Total train interactions: 2423635
+2025-12-31 03:24:15,395 - INFO - Total validation interactions: 619423
+2025-12-31 03:24:17,174 - INFO - Train split saved at: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\Hybird_train_split.csv
+2025-12-31 03:24:17,174 - INFO - Validation split saved at: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\Hybird_val_split.csv
+2025-12-31 03:24:17,174 - INFO - ===== 3b. User grouping based on actual data distribution =====
+2025-12-31 03:24:17,191 - INFO - User grouping results:
+2025-12-31 03:24:17,191 - INFO -   Thresholds: low <= 47, mid <= 108, high > 108
+2025-12-31 03:24:17,192 - INFO -   Group distribution: low=8979 (33.1%), mid=8922 (32.9%), high=9194 (33.9%)
+2025-12-31 03:24:17,192 - INFO - ===== 3c. Saving user groups to CSV =====
+2025-12-31 03:24:17,221 - INFO - User groups CSV saved at: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\user_groups.csv
+2025-12-31 03:25:42,208 - INFO - Group low train/val CSV saved: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\groups\low_data.csv
+2025-12-31 03:27:10,424 - INFO - Group mid train/val CSV saved: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\groups\mid_data.csv
+2025-12-31 03:28:42,879 - INFO - Group high train/val CSV saved: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\groups\high_data.csv
+2025-12-31 03:28:42,880 - INFO - ===== 4. Initializing models with fixed parameters =====
+2025-12-31 03:58:18,971 - INFO - Models initialized
+2025-12-31 03:58:18,971 - INFO - ===== 9. Bayesian optimization of weights =====
+2025-12-31 03:58:18,972 - INFO - ===== 9. Bayesian optimization of EASE per group =====
+2025-12-31 03:58:18,972 - INFO - --- Optimizing EASE for group low ---
+2025-12-31 04:55:15,631 - INFO - 
+============================ Start NEW ===========================
+2025-12-31 04:55:15,631 - INFO - ===== 1. Loading data =====
+2025-12-31 04:55:15,947 - INFO - Training data loaded, shape=(3043058, 2)
+2025-12-31 04:55:15,950 - INFO - Target users loaded, shape=(27095, 1)
+2025-12-31 04:55:15,953 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-31 04:55:15,953 - INFO - ===== 2. Building URM =====
+2025-12-31 04:55:15,993 - INFO - URM_all built, non-zero elements=3043058
+2025-12-31 04:55:15,993 - INFO - ===== 3. Splitting train/validation sets =====
+2025-12-31 04:55:26,578 - INFO - Train/validation split done, train nnz=2423635, val nnz=619423
+2025-12-31 04:55:26,579 - INFO - Total train interactions: 2423635
+2025-12-31 04:55:26,579 - INFO - Total validation interactions: 619423
+2025-12-31 04:55:28,276 - INFO - Train split saved at: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\Hybird_train_split.csv
+2025-12-31 04:55:28,276 - INFO - Validation split saved at: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\Hybird_val_split.csv
+2025-12-31 04:55:28,276 - INFO - ===== 3b. User grouping based on actual data distribution =====
+2025-12-31 04:55:28,293 - INFO - User grouping results:
+2025-12-31 04:55:28,293 - INFO -   Thresholds: low <= 47, mid <= 108, high > 108
+2025-12-31 04:55:28,293 - INFO -   Group distribution: low=8979 (33.1%), mid=8922 (32.9%), high=9194 (33.9%)
+2025-12-31 04:55:28,293 - INFO - ===== 3c. Saving user groups to CSV =====
+2025-12-31 04:55:28,312 - INFO - User groups CSV saved at: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\user_groups.csv
+2025-12-31 04:55:58,907 - INFO - Group low train/val CSV saved: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\groups\low_data.csv
+2025-12-31 04:56:30,700 - INFO - Group mid train/val CSV saved: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\groups\mid_data.csv
+2025-12-31 04:57:26,843 - INFO - Group high train/val CSV saved: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\groups\high_data.csv
+2025-12-31 04:57:26,843 - INFO - ===== 4. Initializing models with fixed parameters =====
+2025-12-31 05:19:34,119 - INFO - 
+============================ Start NEW ===========================
+2025-12-31 05:19:34,119 - INFO - ===== 1. Loading data =====
+2025-12-31 05:19:34,463 - INFO - Training data loaded, shape=(3043058, 2)
+2025-12-31 05:19:34,467 - INFO - Target users loaded, shape=(27095, 1)
+2025-12-31 05:19:34,471 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-31 05:19:34,471 - INFO - ===== 2. Building URM =====
+2025-12-31 05:19:34,522 - INFO - URM_all built, non-zero elements=3043058
+2025-12-31 05:19:34,522 - INFO - ===== 3. Splitting train/validation sets =====
+2025-12-31 05:19:56,652 - INFO - Train/validation split done, train nnz=2423635, val nnz=619423
+2025-12-31 05:19:56,652 - INFO - Total train interactions: 2423635
+2025-12-31 05:19:56,652 - INFO - Total validation interactions: 619423
+2025-12-31 05:19:58,433 - INFO - Train split saved at: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\Hybird_train_split.csv
+2025-12-31 05:19:58,433 - INFO - Validation split saved at: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\Hybird_val_split.csv
+2025-12-31 05:19:58,433 - INFO - ===== 3b. User grouping based on actual data distribution =====
+2025-12-31 05:19:58,450 - INFO - User grouping results:
+2025-12-31 05:19:58,450 - INFO -   Thresholds: low <= 47, mid <= 108, high > 108
+2025-12-31 05:19:58,450 - INFO -   Group distribution: low=8979 (33.1%), mid=8922 (32.9%), high=9194 (33.9%)
+2025-12-31 05:19:58,450 - INFO - ===== 3c. Saving user groups to CSV =====
+2025-12-31 05:19:58,469 - INFO - User groups CSV saved at: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\user_groups.csv
+2025-12-31 05:21:12,868 - INFO - Group low train/val CSV saved: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\groups\low_data.csv
+2025-12-31 05:22:36,055 - INFO - Group mid train/val CSV saved: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\groups\mid_data.csv
+2025-12-31 05:24:05,475 - INFO - Group high train/val CSV saved: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\groups\high_data.csv
+2025-12-31 05:24:05,476 - INFO - ===== 4. Initializing models with fixed parameters =====
+2025-12-31 05:34:04,880 - INFO - Models initialized
+2025-12-31 05:34:04,880 - INFO - ===== 9. Bayesian optimization of weights =====
+2025-12-31 05:34:04,880 - INFO - ===== 9. Bayesian optimization of EASE per group =====
+2025-12-31 05:34:04,880 - INFO - --- Optimizing EASE for group low ---
+2025-12-31 05:43:12,767 - INFO - --- Optimizing EASE for group mid ---
+2025-12-31 05:53:05,970 - INFO - --- Optimizing EASE for group high ---
+2025-12-31 13:58:36,202 - INFO - 
+============================ Start NEW ===========================
+2025-12-31 13:58:36,204 - INFO - ===== 1. Loading data =====
+2025-12-31 13:58:36,738 - INFO - Training data loaded, shape=(3043058, 2)
+2025-12-31 13:58:36,746 - INFO - Target users loaded, shape=(27095, 1)
+2025-12-31 13:58:36,757 - INFO - Number of users: 27095, Number of items: 6969
+2025-12-31 13:58:36,757 - INFO - ===== 2. Building URM =====
+2025-12-31 13:58:36,836 - INFO - URM_all built, non-zero elements=3043058
+2025-12-31 13:58:36,836 - INFO - ===== 3. Splitting train/validation sets =====
+2025-12-31 13:58:56,198 - INFO - Train/validation split done, train nnz=2423635, val nnz=619423
+2025-12-31 13:58:56,198 - INFO - Total train interactions: 2423635
+2025-12-31 13:58:56,198 - INFO - Total validation interactions: 619423
+2025-12-31 13:59:02,609 - INFO - Train split saved at: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\Hybird_train_split.csv
+2025-12-31 13:59:02,609 - INFO - Validation split saved at: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\Hybird_val_split.csv
+2025-12-31 13:59:02,610 - INFO - ===== 3b. User grouping based on actual data distribution =====
+2025-12-31 13:59:02,658 - INFO - User grouping results:
+2025-12-31 13:59:02,659 - INFO -   Thresholds: low <= 47, mid <= 108, high > 108
+2025-12-31 13:59:02,659 - INFO -   Group distribution: low=8979 (33.1%), mid=8922 (32.9%), high=9194 (33.9%)
+2025-12-31 13:59:02,659 - INFO - ===== 3c. Saving user groups to CSV =====
+2025-12-31 13:59:02,741 - INFO - User groups CSV saved at: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\user_groups.csv
+2025-12-31 13:59:55,819 - INFO - Group low train/val CSV saved: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\groups\low_data.csv
+2025-12-31 14:01:18,252 - INFO - Group mid train/val CSV saved: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\groups\mid_data.csv
+2025-12-31 14:02:53,589 - INFO - Group high train/val CSV saved: D:\Aa_Polimi\Polimi_Studying\Sem3\RECOMMENDER_SYSTEMS\Project\RecSysPolimi\RecSys_Course_AT_PoliMi\log\Hybird\groups\high_data.csv
+2025-12-31 14:02:53,590 - INFO - ===== 4. Initializing models with fixed parameters =====
+2025-12-31 14:33:31,687 - INFO - Models initialized
+2025-12-31 14:33:31,688 - INFO - ===== 9. Bayesian optimization of weights =====
+2025-12-31 14:33:31,688 - INFO - ===== 9. Bayesian optimization of EASE per group =====
+2025-12-31 14:33:31,689 - INFO - --- Optimizing EASE for group low ---
+2025-12-31 14:57:56,906 - INFO - --- Optimizing EASE for group mid ---
+2025-12-31 15:21:55,366 - INFO - --- Optimizing EASE for group high ---
+2025-12-31 17:29:40,543 - INFO - [low] Best weights: {'EASE': 0.40915124567664446, 'ItemKNN': 0.5207973066455828, 'Graph': 0.07005144767777277}, Recall@20=0.25160
+2025-12-31 17:29:40,544 - INFO - === Group low final weights ===
+2025-12-31 17:29:40,544 - INFO - EASE: weight=0.409
+2025-12-31 17:29:40,544 - INFO - ItemKNN: weight=0.521
+2025-12-31 17:29:40,544 - INFO - Graph: weight=0.070
+2025-12-31 19:51:53,236 - INFO - [mid] Best weights: {'EASE': 0.027389652830741535, 'SLIM': 0.2878495022106529, 'ItemKNN': 0.521775507761586, 'Graph': 0.16298533719701946}, Recall@20=0.14457
+2025-12-31 19:51:53,240 - INFO - === Group mid final weights ===
+2025-12-31 19:51:53,240 - INFO - EASE: weight=0.027
+2025-12-31 19:51:53,241 - INFO - SLIM: weight=0.288
+2025-12-31 19:51:53,241 - INFO - ItemKNN: weight=0.522
+2025-12-31 19:51:53,242 - INFO - Graph: weight=0.163
+2025-12-31 22:42:21,770 - INFO - [high] Best weights: {'EASE': 0.015316659101758869, 'SLIM': 0.635145482640171, 'ItemKNN': 0.33961428982010883, 'Graph': 0.009923568437961335}, Recall@20=0.07462
+2025-12-31 22:42:21,774 - INFO - === Group high final weights ===
+2025-12-31 22:42:21,774 - INFO - EASE: weight=0.015
+2025-12-31 22:42:21,774 - INFO - SLIM: weight=0.635
+2025-12-31 22:42:21,776 - INFO - ItemKNN: weight=0.340
+2025-12-31 22:42:21,776 - INFO - Graph: weight=0.010
+2025-12-31 22:49:53,345 - INFO - Submission generated
+2026-01-01 23:00:21,980 - INFO - 
+============================ Start NEW ===========================
+2026-01-01 23:00:21,980 - INFO - ===== 1. Loading data =====
+2026-01-01 23:00:22,191 - INFO - Training data loaded, shape=(3043058, 2)
+2026-01-01 23:00:22,194 - INFO - Target users loaded, shape=(27095, 1)
+2026-01-01 23:00:22,196 - INFO - Number of users: 27095, Number of items: 6969
+2026-01-01 23:01:14,954 - INFO - 
+============================ Start NEW ===========================
+2026-01-01 23:01:14,954 - INFO - ===== 1. Loading data =====
+2026-01-01 23:01:15,187 - INFO - Training data loaded, shape=(3043058, 2)
+2026-01-01 23:01:15,190 - INFO - Target users loaded, shape=(27095, 1)
+2026-01-01 23:01:15,193 - INFO - Number of users: 27095, Number of items: 6969
+2026-01-01 23:03:35,322 - INFO - 
+============================ Start NEW ===========================
+2026-01-01 23:03:35,323 - INFO - ===== 1. Loading data =====
+2026-01-01 23:03:35,564 - INFO - Training data loaded, shape=(3043058, 2)
+2026-01-01 23:03:35,567 - INFO - Target users loaded, shape=(27095, 1)
+2026-01-01 23:03:35,570 - INFO - Number of users: 27095, Number of items: 6969
+2026-01-01 23:07:46,791 - INFO - 
+============================ Start NEW ===========================
+2026-01-01 23:07:46,791 - INFO - ===== 1. Loading data =====
+2026-01-01 23:07:47,097 - INFO - Training data loaded, shape=(3043058, 2)
+2026-01-01 23:07:47,100 - INFO - Target users loaded, shape=(27095, 1)
+2026-01-01 23:07:47,103 - INFO - Number of users: 27095, Number of items: 6969
+2026-01-01 23:10:09,286 - INFO - 
+============================ Start NEW ===========================
+2026-01-01 23:10:09,287 - INFO - ===== 1. Loading data =====
+2026-01-01 23:10:09,572 - INFO - Training data loaded, shape=(3043058, 2)
+2026-01-01 23:10:09,576 - INFO - Target users loaded, shape=(27095, 1)
+2026-01-01 23:10:09,579 - INFO - Number of users: 27095, Number of items: 6969
+2026-01-01 23:10:47,746 - INFO - Fixed algorithms and parameters defined for each group.
+2026-01-01 23:27:19,178 - INFO - 
+============================ Start NEW ===========================
+2026-01-01 23:27:19,178 - INFO - ===== 1. Loading data =====
+2026-01-01 23:27:19,411 - INFO - Training data loaded, shape=(3043058, 2)
+2026-01-01 23:27:19,414 - INFO - Target users loaded, shape=(27095, 1)
+2026-01-01 23:27:19,417 - INFO - Number of users: 27095, Number of items: 6969
+2026-01-01 23:27:27,746 - INFO - Fixed algorithms and parameters defined for each group.
+2026-01-01 23:29:14,911 - INFO - 
+============================ Start NEW ===========================
+2026-01-01 23:29:14,911 - INFO - ===== 1. Loading data =====
+2026-01-01 23:29:15,159 - INFO - Training data loaded, shape=(3043058, 2)
+2026-01-01 23:29:15,162 - INFO - Target users loaded, shape=(27095, 1)
+2026-01-01 23:29:15,165 - INFO - Number of users: 27095, Number of items: 6969
+2026-01-01 23:29:23,510 - INFO - Fixed algorithms and parameters defined for each group.
+2026-01-01 23:31:22,450 - INFO - 
+============================ Start NEW ===========================
+2026-01-01 23:31:22,450 - INFO - ===== 1. Loading data =====
+2026-01-01 23:31:22,705 - INFO - Training data loaded, shape=(3043058, 2)
+2026-01-01 23:31:22,707 - INFO - Target users loaded, shape=(27095, 1)
+2026-01-01 23:31:22,710 - INFO - Number of users: 27095, Number of items: 6969
+2026-01-01 23:31:40,630 - INFO - Fixed algorithms and parameters defined for each group.
+2026-01-01 23:35:46,530 - INFO - 
+============================ Start NEW ===========================
+2026-01-01 23:35:46,530 - INFO - ===== 1. Loading data =====
+2026-01-01 23:35:46,886 - INFO - Training data loaded, shape=(3043058, 2)
+2026-01-01 23:35:46,889 - INFO - Target users loaded, shape=(27095, 1)
+2026-01-01 23:35:46,892 - INFO - Number of users: 27095, Number of items: 6969
+2026-01-01 23:36:26,707 - INFO - Fixed algorithms and parameters defined for each group.
+2026-01-01 23:55:54,372 - INFO - 
+============================ Start NEW ===========================
+2026-01-01 23:55:54,372 - INFO - ===== 1. Loading data =====
+2026-01-01 23:55:54,616 - INFO - Training data loaded, shape=(3043058, 2)
+2026-01-01 23:55:54,621 - INFO - Target users loaded, shape=(27095, 1)
+2026-01-01 23:55:54,625 - INFO - Number of users: 27095, Number of items: 6969
+2026-01-01 23:56:03,707 - INFO - Fixed algorithms and parameters defined for each group.
+2026-01-01 23:59:14,291 - INFO - 
+============================ Start NEW ===========================
+2026-01-01 23:59:14,291 - INFO - ===== 1. Loading data =====
+2026-01-01 23:59:14,550 - INFO - Training data loaded, shape=(3043058, 2)
+2026-01-01 23:59:14,553 - INFO - Target users loaded, shape=(27095, 1)
+2026-01-01 23:59:14,555 - INFO - Number of users: 27095, Number of items: 6969
+2026-01-01 23:59:22,954 - INFO - Fixed algorithms and parameters defined for each group.
+2026-01-02 00:02:38,782 - INFO - 
+============================ Start NEW ===========================
+2026-01-02 00:02:38,782 - INFO - ===== 1. Loading data =====
+2026-01-02 00:02:39,015 - INFO - Training data loaded, shape=(3043058, 2)
+2026-01-02 00:02:39,018 - INFO - Target users loaded, shape=(27095, 1)
+2026-01-02 00:02:39,021 - INFO - Number of users: 27095, Number of items: 6969
+2026-01-02 00:02:47,035 - INFO - Fixed algorithms and parameters defined for each group.
+2026-01-02 00:05:09,068 - INFO - 
+============================ Start NEW ===========================
+2026-01-02 00:05:09,068 - INFO - ===== 1. Loading data =====
+2026-01-02 00:05:09,329 - INFO - Training data loaded, shape=(3043058, 2)
+2026-01-02 00:05:09,332 - INFO - Target users loaded, shape=(27095, 1)
+2026-01-02 00:05:09,335 - INFO - Number of users: 27095, Number of items: 6969
+2026-01-02 00:05:17,966 - INFO - Fixed algorithms and parameters defined for each group.
+2026-01-02 00:06:41,503 - INFO - 
+============================ Start NEW ===========================
+2026-01-02 00:06:41,503 - INFO - ===== 1. Loading data =====
+2026-01-02 00:06:41,762 - INFO - Training data loaded, shape=(3043058, 2)
+2026-01-02 00:06:41,764 - INFO - Target users loaded, shape=(27095, 1)
+2026-01-02 00:06:41,768 - INFO - Number of users: 27095, Number of items: 6969
+2026-01-02 00:06:50,178 - INFO - Fixed algorithms and parameters defined for each group.
+2026-01-02 00:09:32,013 - INFO - 
+============================ Start NEW ===========================
+2026-01-02 00:09:32,013 - INFO - ===== 1. Loading data =====
+2026-01-02 00:09:32,288 - INFO - Training data loaded, shape=(3043058, 2)
+2026-01-02 00:09:32,291 - INFO - Target users loaded, shape=(27095, 1)
+2026-01-02 00:09:32,294 - INFO - Number of users: 27095, Number of items: 6969
+2026-01-02 00:09:53,967 - INFO - Fixed algorithms and parameters defined for each group.
+2026-01-02 00:22:45,024 - INFO - 
+============================ Start NEW ===========================
+2026-01-02 00:22:45,024 - INFO - ===== 1. Loading data =====
+2026-01-02 00:22:45,316 - INFO - Training data loaded, shape=(3043058, 2)
+2026-01-02 00:22:45,319 - INFO - Target users loaded, shape=(27095, 1)
+2026-01-02 00:22:45,322 - INFO - Number of users: 27095, Number of items: 6969
+2026-01-02 00:22:55,305 - INFO - Fixed algorithms and parameters defined for each group.
+2026-01-02 00:34:36,531 - INFO - 
+============================ Start NEW ===========================
+2026-01-02 00:34:36,531 - INFO - ===== 1. Loading data =====
+2026-01-02 00:34:36,776 - INFO - Training data loaded, shape=(3043058, 2)
+2026-01-02 00:34:36,779 - INFO - Target users loaded, shape=(27095, 1)
+2026-01-02 00:34:36,782 - INFO - Number of users: 27095, Number of items: 6969
+2026-01-02 00:34:45,993 - INFO - Fixed algorithms and parameters defined for each group.
+2026-01-02 00:52:44,082 - INFO - 
+============================ Start NEW ===========================
+2026-01-02 00:52:44,082 - INFO - ===== 1. Loading data =====
+2026-01-02 00:52:44,322 - INFO - Training data loaded, shape=(3043058, 2)
+2026-01-02 00:52:44,325 - INFO - Target users loaded, shape=(27095, 1)
+2026-01-02 00:52:44,327 - INFO - Number of users: 27095, Number of items: 6969
+2026-01-02 00:52:52,976 - INFO - Fixed algorithms and parameters defined for each group.
+2026-01-02 00:56:06,825 - INFO - 
+============================ Start NEW ===========================
+2026-01-02 00:56:06,825 - INFO - ===== 1. Loading data =====
+2026-01-02 00:56:07,069 - INFO - Training data loaded, shape=(3043058, 2)
+2026-01-02 00:56:07,072 - INFO - Target users loaded, shape=(27095, 1)
+2026-01-02 00:56:07,076 - INFO - Number of users: 27095, Number of items: 6969
+2026-01-02 00:56:32,161 - INFO - Fixed algorithms and parameters defined for each group.
+2026-01-02 01:00:57,830 - INFO - 
+============================ Start NEW ===========================
+2026-01-02 01:00:57,830 - INFO - ===== 1. Loading data =====
+2026-01-02 01:00:58,077 - INFO - Training data loaded, shape=(3043058, 2)
+2026-01-02 01:00:58,080 - INFO - Target users loaded, shape=(27095, 1)
+2026-01-02 01:00:58,084 - INFO - Number of users: 27095, Number of items: 6969
+2026-01-02 01:01:20,277 - INFO - Fixed algorithms and parameters defined for each group.
+2026-01-02 01:11:08,671 - INFO - 
+============================ Start NEW ===========================
+2026-01-02 01:11:08,671 - INFO - ===== 1. Loading data =====
+2026-01-02 01:11:08,934 - INFO - Training data loaded, shape=(3043058, 2)
+2026-01-02 01:11:08,939 - INFO - Target users loaded, shape=(27095, 1)
+2026-01-02 01:11:08,944 - INFO - Number of users: 27095, Number of items: 6969
+2026-01-02 01:11:17,900 - INFO - Fixed algorithms and parameters defined for each group.
+2026-01-02 01:52:34,817 - INFO - 
+============================ Start NEW ===========================
+2026-01-02 01:57:04,647 - INFO - 
+============================ Start NEW ===========================
+2026-01-02 02:42:16,778 - INFO - 
+============================ Start NEW ===========================
+2026-01-02 03:30:23,081 - INFO - 
+============================ Start NEW ===========================
+2026-01-02 03:40:48,454 - INFO - 
+============================ Start NEW ===========================
+2026-01-02 04:13:27,565 - INFO - 
+============================ Start NEW ===========================
+2026-01-02 04:27:31,335 - INFO - 
+============================ Start NEW ===========================
